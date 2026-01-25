@@ -19,12 +19,7 @@ This section describes the steps to install the [IIC-OSIC-TOOLS](https://github.
   - During installation you will be asked for _username_ and _password_ , this will be your admin user so don't lose it!
 - Download and install [**Docker Desktop**](https://docs.docker.com/desktop/setup/install/windows-install/). Create a free user and login to the _Dashboard_
   - During installation, if asked, select: ✅ Use WSL 2 instead of Hyper-V (recommneded)
-- Download the tarball of the docker image `hpretl/iic-osic-tools:2025.12` [iic-osic-tools.tar](https://drive.google.com/file/d/1XKX3YiPOB-bbzrQmoyuEeTAPZQt6oMrt/view?usp=drivesdk) to say `C:\Users\<username>\Downloads`
-  - **NOTE**: It's 4.2GB!! It will take a while if a slow connection.
-- Load the docker image using the command line Terminal (or Powershell):
-  - `cd C:\Users\<user>\Downloads`
-  - `docker load -i iic-osic-tools.tar`
-- _Alternatively_ pull it off from docker hub: `docker pull hpretl/iic-osic-tools:2025.12`
 - Download the _startup_ script from this repo: `start_nes_x.bat`
 - Start the docker shell from the Terminal: `./start_nes_x.bat`
+  - **NOTE** The image is 4GB! so takes a while for the first time. 
 
