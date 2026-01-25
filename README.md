@@ -10,27 +10,21 @@ Annual VLSI Summit on Nanotechnology and Embedded System (NES)
 
 # HOWTO: Docker-based OSIC-TOOLS on Windows 11 (10)
 
-This section describes the steps to install the [OSIC-TOOLS]() from IIC required for the workshop on **Day-2 (Sat)**.
+This section describes the steps to install the [IIC-OSIC-TOOLS](https://github.com/iic-jku/iic-osic-tools) from [ Department for Integrated Circuits (ICD), Johannes Kepler University (JKU)](https://iic.jku.at/) required for the workshop on **Day-2 (Sat)**. The docker container has a lot of open-source tools including the ones required for the workshop namely: `xschem`, `ngspice`, `magic`, and `Librelane` .
 
-- Install **WSL** using command line in Powershell (or Terminal) as admin:
+- Install **WSL** using command line in Terminal (or Powershell) as admin:
   - `wsl --install`
 - Install **Ubuntu 24.04**:
   - `wsl --install -d Ubuntu-24.04`
   - During installation you will be asked for _username_ and _password_ , this will be your admin user so don't lose it!
-- Download and install [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/). Create a free user and login to the _Dashboard_
+- Download and install [**Docker Desktop**](https://docs.docker.com/desktop/setup/install/windows-install/). Create a free user and login to the _Dashboard_
   - During installation, if asked, select: ✅ Use WSL 2 instead of Hyper-V (recommneded)
-- 
+- Download the tarball of the docker image `hpretl/iic-osic-tools:2025.12` [iic-osic-tools.tar](https://drive.google.com/file/d/1XKX3YiPOB-bbzrQmoyuEeTAPZQt6oMrt/view?usp=drivesdk) to say `C:\Users\<username>\Downloads`
+  - **NOTE**: It's 4.2GB!! It will take a while if a slow connection.
+- Load the docker image using the command line Terminal (or Powershell):
+  - `cd C:\Users\<user>\Downloads`
+  - `docker load -i iic-osic-tools.tar`
+- _Alternatively_ pull it off from docker hub: `docker pull hpretl/iic-osic-tools:2025.12`
+- Download the _startup_ script from this repo: `start_nes_x.bat`
+- Start the docker shell from the Terminal: `./start_nes_x.bat`
 
- - **QUICK-START GUIDE for INSTALLING IIC OSIC Tools in Windows** 
-    - Assuming **WSL is installed**.
-    - Download and install **Docker Desktop**. Create a free user and login to the _Dashboard_
-      - During install the select: ✅ Use WSL 2 instead of Hyper-V (recommneded)
-    - Copy the `start_chipathon_vnc.bat` from the [Chipathon /resource](https://github.com/sscs-ose/sscs-chipathon-2025/blob/main/resources/IIC-OSIC-TOOLS/start_chipathon_vnc.bat) page to a accessible location eg. `C:\Users\<username>\Downloads`
-    - Start the a Powershell in admin mode: `Windows-> Right-Click -> Windows Powershell (admin)`
-    - Change directory to the _Downloads_ folder and execute the _batch file_ `.\start_chipathon_vnc.bat`
-      - **IMPORTANT NOTE**: This downloads a >2GB docker image so make sure you have a good internet connection and you are plugged in.
-    - After installation you can start the docker container from the _Dashboard_ or from the _Powershell_
-    - This will start a VNC Server and you can login using a VNC client like Tiger VNC (If you haven't download and install from the Web)
-      - In the connect window enter `localhost:5901`
-      - When asked for passwprd enter `abc123`
-    - Now you can access the Linux desktop with all the EDA tools available.
