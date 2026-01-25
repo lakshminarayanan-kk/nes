@@ -21,5 +21,8 @@ This section describes the steps to install the [IIC-OSIC-TOOLS](https://github.
   - During installation, if asked, select: ✅ Use WSL 2 instead of Hyper-V (recommneded)
 - Download the _startup_ script from this repo: `start_nes_x.bat`
 - Start the docker shell from the Terminal: `./start_nes_x.bat`
-  - **NOTE** The image is 4GB! so takes a while for the first time. 
+  - **NOTE** The image is 4GB! so takes a while for the first time.
+- When you restart your device, you need to restart the docker engine by starting the docker desktop.
+- When running `./start_nes_x.bat` subsequently, you will get a message saying the "Container iic-osic-tools_xserver exists. Restart with
+    `docker start iic-osic-tools_xserver` . So use that command to start the container.  
 
