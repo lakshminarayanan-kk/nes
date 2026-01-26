@@ -22,7 +22,7 @@ This section describes the steps to install the [IIC-OSIC-TOOLS](https://github.
 - Download the _startup_ script from this repo: `start_nes_x.bat`
 - Start the docker shell from the Terminal: `./start_nes_x.bat`
   - **NOTE** The image is 4GB! so takes a while for the first time.
-- When you restart your device, you need to restart the docker engine by starting the docker desktop.
+- When you restart your device, you need to **restart** the _docker engine_ by starting the **Docker Desktop**.
 - When running `./start_nes_x.bat` subsequently, you will get a message saying the "Container iic-osic-tools_xserver exists. Restart with
     `docker start iic-osic-tools_xserver` . So use that command to start the container.  
 
