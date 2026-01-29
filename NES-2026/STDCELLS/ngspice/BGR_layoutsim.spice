@@ -1,6 +1,6 @@
 * NGSPICE file created from BGR_final2.ext - technology: sky130A
 .title BGR-sc  test
-.lib /home/somya/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
 .temp 27
 .global VDD GND
 
