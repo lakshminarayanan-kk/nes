@@ -1,7 +1,7 @@
 ** sch_path: /home/somya/work/xschem/BGR_final_copy_sc.sch
 .title BGR-sc  test
 *.include /home/somya/sim/BGR_layoutpex.spice
-.lib /home/somya/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
 .temp 27
 .global VDD GND
 
