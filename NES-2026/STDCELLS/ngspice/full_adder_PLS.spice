@@ -1,7 +1,7 @@
 * NGSPICE file created from full_adder_mag.ext - technology: sky130A
 .title Full_Adder
-.lib /home/somya/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
-.include /home/somya/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
 .temp 27
 .global VPWR VGND VNB VPB
 
