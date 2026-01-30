@@ -1,0 +1,131 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/27-openroad-globalplacement/picorv32.odb'…
+Reading design constraints file at '/usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4
+[INFO] Setting input delay to: 4
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO] Setting RC values…
+[INFO RSZ-0027] Inserted 34 input buffers.
+[INFO RSZ-0028] Inserted 201 output buffers.
+[INFO RSZ-0058] Using max wire length 5786um.
+Iteration | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------
+        0 |       0 |       0 |             0 |      7143
+      100 |      94 |       0 |             3 |      7043
+      200 |     132 |       0 |             5 |      6943
+      300 |     176 |       0 |             9 |      6843
+      400 |     254 |       9 |            14 |      6743
+      500 |     336 |      19 |            18 |      6643
+      600 |     387 |      25 |            19 |      6543
+      700 |     430 |      35 |            23 |      6443
+      800 |     480 |      35 |            25 |      6343
+      900 |     548 |      45 |            29 |      6243
+     1000 |     576 |      55 |            31 |      6143
+     1100 |     650 |      69 |            36 |      6043
+     1200 |     716 |      74 |            39 |      5943
+     1300 |     756 |      80 |            42 |      5843
+     1400 |     830 |      91 |            46 |      5743
+     1500 |     898 |      95 |            50 |      5643
+     1600 |     969 |     100 |            53 |      5543
+     1700 |    1017 |     108 |            56 |      5443
+     1800 |    1017 |     108 |            56 |      5343
+     1900 |    1064 |     113 |            57 |      5243
+     2000 |    1138 |     123 |            61 |      5143
+     2100 |    1202 |     178 |            72 |      5043
+     2200 |    1275 |     205 |            78 |      4943
+     2300 |    1368 |     205 |            79 |      4843
+     2400 |    1517 |     291 |            97 |      4743
+     2500 |    1590 |     299 |            99 |      4643
+     2600 |    1684 |     299 |            99 |      4543
+     2700 |    1792 |     314 |           104 |      4443
+     2800 |    1888 |     316 |           107 |      4343
+     2900 |    1989 |     324 |           109 |      4243
+     3000 |    2081 |     324 |           109 |      4143
+     3100 |    2181 |     324 |           109 |      4043
+     3200 |    2261 |     336 |           115 |      3943
+     3300 |    2361 |     346 |           117 |      3843
+     3400 |    2432 |     346 |           117 |      3743
+     3500 |    2505 |     346 |           117 |      3643
+     3600 |    2571 |     346 |           117 |      3543
+     3700 |    2669 |     363 |           122 |      3443
+     3800 |    2743 |     396 |           129 |      3343
+     3900 |    2831 |     396 |           129 |      3243
+     4000 |    2916 |     408 |           132 |      3143
+     4100 |    3037 |     440 |           139 |      3043
+     4200 |    3133 |     440 |           139 |      2943
+     4300 |    3233 |     440 |           139 |      2843
+     4400 |    3325 |     440 |           139 |      2743
+     4500 |    3425 |     440 |           139 |      2643
+     4600 |    3525 |     440 |           139 |      2543
+     4700 |    3606 |     445 |           142 |      2443
+     4800 |    3688 |     463 |           145 |      2343
+     4900 |    3788 |     466 |           146 |      2243
+     5000 |    3902 |     484 |           150 |      2143
+     5100 |    4093 |     618 |           175 |      2043
+     5200 |    4204 |     631 |           177 |      1943
+     5300 |    4428 |     772 |           197 |      1843
+     5400 |    4577 |     842 |           225 |      1743
+     5500 |    4718 |     895 |           247 |      1643
+     5600 |    4817 |     895 |           247 |      1543
+     5700 |    4926 |     907 |           253 |      1443
+     5800 |    5026 |     907 |           253 |      1343
+     5900 |    5126 |     907 |           253 |      1243
+     6000 |    5226 |     907 |           253 |      1143
+     6100 |    5326 |     907 |           253 |      1043
+     6200 |    5426 |     907 |           253 |       943
+     6300 |    5526 |     907 |           253 |       843
+     6400 |    5626 |     907 |           253 |       743
+     6500 |    5726 |     907 |           253 |       643
+     6600 |    5826 |     907 |           253 |       543
+     6700 |    5922 |     907 |           253 |       443
+     6800 |    6132 |    1043 |           260 |       343
+     6900 |    6170 |    1062 |           261 |       243
+     7000 |    6170 |    1062 |           261 |       143
+     7100 |    6170 |    1062 |           261 |        43
+    final |    6170 |    1062 |           261 |         0
+---------------------------------------------------------
+[INFO RSZ-0034] Found 56 slew violations.
+[INFO RSZ-0035] Found 212 fanout violations.
+[INFO RSZ-0038] Inserted 1062 buffers in 261 nets.
+[INFO RSZ-0039] Resized 6170 instances.
+[INFO RSZ-0042] Inserted 106 tie sky130_fd_sc_hd__conb_1 instances.
+Placement Analysis
+---------------------------------
+total displacement      24398.1 u
+average displacement        2.3 u
+max displacement           13.2 u
+original HPWL          267549.2 u
+legalized HPWL         290152.2 u
+delta HPWL                    8 %
+
+[INFO DPL-0020] Mirrored 3046 instances
+[INFO DPL-0021] HPWL before          290152.2 u
+[INFO DPL-0022] HPWL after           284136.3 u
+[INFO DPL-0023] HPWL delta               -2.1 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               308    1156.11
+  Tap cell                               2496    3123.00
+  Buffer                                   40     150.14
+  Timing Repair Buffer                   1297    7927.60
+  Inverter                                 71     266.51
+  Sequential cell                        1597   32083.27
+  Multi-Input combinational cell         4992   51803.43
+  Total                                 10801   96510.06
+Writing OpenROAD database to '/foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/31-openroad-repairdesignpostgpl/picorv32.odb'…
+Writing netlist to '/foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/31-openroad-repairdesignpostgpl/picorv32.nl.v'…
+Writing powered netlist to '/foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/31-openroad-repairdesignpostgpl/picorv32.pnl.v'…
+Writing layout to '/foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/31-openroad-repairdesignpostgpl/picorv32.def'…
+Writing timing constraints to '/foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/31-openroad-repairdesignpostgpl/picorv32.sdc'…

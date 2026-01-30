@@ -1,0 +1,984 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.60 (git sha1 5bafeb77d, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)
+
+1. Executing Liberty frontend: /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: src/udcounter.v
+Parsing SystemVerilog input from `src/udcounter.v' to AST representation.
+verilog frontend filename src/udcounter.v
+Storing AST representation for module `$abstract\udcounter'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\udcounter'.
+Generating RTLIL representation for module `\udcounter'.
+
+4.1. Analyzing design hierarchy..
+Top module:  \udcounter
+
+4.2. Analyzing design hierarchy..
+Top module:  \udcounter
+Removing unused module `$abstract\udcounter'.
+Removed 1 unused modules.
+Renaming module udcounter to udcounter.
+
+5. Generating Graphviz representation of design.
+Writing dot description to `/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/06-yosys-synthesis/hierarchy.dot'.
+Dumping module udcounter to page 1.
+
+6. Executing TRIBUF pass.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \udcounter
+
+7.2. Analyzing design hierarchy..
+Top module:  \udcounter
+Removed 0 unused modules.
+
+8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+9. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$src/udcounter.v:8$1 in module udcounter.
+Removed a total of 0 dead cases.
+
+10. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+11. Executing PROC_INIT pass (extract init attributes).
+
+12. Executing PROC_ARST pass (detect async resets in processes).
+
+13. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~4 debug messages>
+
+14. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\udcounter.$proc$src/udcounter.v:8$1'.
+     1/1: $0\count[3:0]
+
+15. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+16. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\udcounter.\count' using process `\udcounter.$proc$src/udcounter.v:8$1'.
+  created $dff cell `$procdff$18' with positive edge clock.
+
+17. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+18. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 4 empty switches in `\udcounter.$proc$src/udcounter.v:8$1'.
+Removing empty process `udcounter.$proc$src/udcounter.v:8$1'.
+Cleaned up 4 empty switches.
+
+19. Executing CHECK pass (checking for obvious problems).
+Checking module udcounter...
+Found and reported 0 problems.
+
+20. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+<suppressed ~1 debug messages>
+
+21. Executing FLATTEN pass (flatten design).
+
+22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+23. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+24. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+25. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+26. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \udcounter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~5 debug messages>
+
+27. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \udcounter.
+Performed a total of 0 changes.
+
+28. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+29. Executing OPT_DFF pass (perform DFF optimizations).
+
+30. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+31. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+32. Executing FSM pass (extract and optimize FSM).
+
+32.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+32.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+32.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+32.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+32.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+32.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+32.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+32.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+34. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+35. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \udcounter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~5 debug messages>
+
+36. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \udcounter.
+Performed a total of 0 changes.
+
+37. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+38. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$18 ($dff) from module udcounter (D = $procmux$13_Y, Q = \count, rval = 4'0000).
+
+39. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+40. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+41. Rerunning OPT passes. (Maybe there is more to do…)
+
+42. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \udcounter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+43. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \udcounter.
+Performed a total of 0 changes.
+
+44. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+45. Executing OPT_DFF pass (perform DFF optimizations).
+
+46. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+47. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+48. Executing WREDUCE pass (reducing word size of cells).
+
+49. Executing PEEPOPT pass (run peephole optimizers).
+
+50. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+51. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module udcounter:
+  creating $macc model for $add$src/udcounter.v:16$3 ($add).
+  creating $macc model for $sub$src/udcounter.v:21$5 ($sub).
+  creating $alu model for $macc $sub$src/udcounter.v:21$5.
+  creating $alu model for $macc $add$src/udcounter.v:16$3.
+  creating $alu cell for $add$src/udcounter.v:16$3: $auto$alumacc.cc:512:replace_alu$20
+  creating $alu cell for $sub$src/udcounter.v:21$5: $auto$alumacc.cc:512:replace_alu$23
+  created 2 $alu and 0 $macc cells.
+
+52. Executing SHARE pass (SAT-based resource sharing).
+
+53. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+54. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+55. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \udcounter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+56. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \udcounter.
+Performed a total of 0 changes.
+
+57. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+58. Executing OPT_DFF pass (perform DFF optimizations).
+
+59. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+60. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+61. Executing MEMORY pass.
+
+61.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+61.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+61.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+61.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+61.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+61.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+61.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+61.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+61.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+61.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+62. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+63. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+64. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+65. Executing OPT_DFF pass (perform DFF optimizations).
+
+66. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+67. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+68. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+69. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+70. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \udcounter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+71. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \udcounter.
+Performed a total of 0 changes.
+
+72. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+73. Executing OPT_SHARE pass.
+
+74. Executing OPT_DFF pass (perform DFF optimizations).
+
+75. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+76. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+77. Executing TECHMAP pass (map to technology primitives).
+
+77.1. Executing Verilog-2005 frontend: /foss/tools/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/foss/tools/yosys/bin/../share/yosys/techmap.v' to AST representation.
+verilog frontend filename /foss/tools/yosys/bin/../share/yosys/techmap.v
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `\$connect'.
+Generating RTLIL representation for module `\$input_port'.
+Successfully finished Verilog frontend.
+
+77.2. Continuing TECHMAP pass.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~289 debug messages>
+
+78. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+<suppressed ~77 debug messages>
+
+79. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+80. Executing OPT_DFF pass (perform DFF optimizations).
+
+81. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+Removed 9 unused cells and 103 unused wires.
+<suppressed ~10 debug messages>
+
+82. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+83. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+84. Executing OPT_DFF pass (perform DFF optimizations).
+
+85. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+86. Executing ABC pass (technology mapping using ABC).
+
+86.1. Extracting gate netlist of module `\udcounter' to `<abc-temp-dir>/input.blif'..
+
+86.1.1. Executed ABC.
+Extracted 34 gates and 41 wires to a netlist network with 5 inputs and 4 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Dec 21 2025 19:49:10)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-7Nlzht/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+
+86.1.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:        5
+ABC RESULTS:               MUX cells:        4
+ABC RESULTS:              NAND cells:        2
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:                OR cells:        6
+ABC RESULTS:             ORNOT cells:        1
+ABC RESULTS:              XNOR cells:        1
+ABC RESULTS:               XOR cells:        5
+ABC RESULTS:        internal signals:       32
+ABC RESULTS:           input signals:        5
+ABC RESULTS:          output signals:        4
+Removing temp directory.
+Removing global temp directory.
+
+87. Executing OPT pass (performing simple optimizations).
+
+87.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+<suppressed ~4 debug messages>
+
+87.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+87.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+87.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+Removed 1 unused cells and 21 unused wires.
+<suppressed ~2 debug messages>
+
+87.5. Finished fast OPT passes.
+
+88. Executing HIERARCHY pass (managing design hierarchy).
+
+88.1. Analyzing design hierarchy..
+Top module:  \udcounter
+
+88.2. Analyzing design hierarchy..
+Top module:  \udcounter
+Removed 0 unused modules.
+
+89. Executing CHECK pass (checking for obvious problems).
+Checking module udcounter...
+Found and reported 0 problems.
+
+90. Printing statistics.
+
+=== udcounter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       33 wire bits
+        4 public wires
+        7 public wire bits
+        4 ports
+        7 port bits
+       30 cells
+        5   $_ANDNOT_
+        4   $_MUX_
+        2   $_NAND_
+        1   $_NOR_
+        1   $_NOT_
+        1   $_ORNOT_
+        6   $_OR_
+        4   $_SDFF_PP0_
+        1   $_XNOR_
+        5   $_XOR_
+
+91. Generating Graphviz representation of design.
+Writing dot description to `/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/06-yosys-synthesis/primitive_techmap.dot'.
+Dumping module udcounter to page 1.
+
+92. Executing OPT pass (performing simple optimizations).
+
+92.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+92.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+92.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \udcounter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+92.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \udcounter.
+Performed a total of 0 changes.
+
+92.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\udcounter'.
+Removed a total of 0 cells.
+
+92.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+92.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+
+92.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module udcounter.
+
+92.9. Finished fast OPT passes. (There is nothing left to do.)
+
+93. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+{
+   "creator": "Yosys 0.60 (git sha1 5bafeb77d, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+   "invocation": "stat -json -liberty /foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/tmp/0078302df03c4c7788402417ce53884c.lib ",
+   "modules": {
+      "\\udcounter": {
+         "num_wires":         30,
+         "num_wire_bits":     33,
+         "num_pub_wires":     4,
+         "num_pub_wire_bits": 7,
+         "num_ports":         4,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         30,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 5,
+            "$_MUX_": 4,
+            "$_NAND_": 2,
+            "$_NOR_": 1,
+            "$_NOT_": 1,
+            "$_ORNOT_": 1,
+            "$_OR_": 6,
+            "$_SDFF_PP0_": 4,
+            "$_XNOR_": 1,
+            "$_XOR_": 5
+         }
+      }
+   },
+      "design": {
+         "num_wires":         30,
+         "num_wire_bits":     33,
+         "num_pub_wires":     4,
+         "num_pub_wire_bits": 7,
+         "num_ports":         4,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         30,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 5,
+            "$_MUX_": 4,
+            "$_NAND_": 2,
+            "$_NOR_": 1,
+            "$_NOT_": 1,
+            "$_ORNOT_": 1,
+            "$_OR_": 6,
+            "$_SDFF_PP0_": 4,
+            "$_XNOR_": 1,
+            "$_XOR_": 5
+         }
+      }
+}
+
+94. Printing statistics.
+
+=== udcounter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       33 wire bits
+        4 public wires
+        7 public wire bits
+        4 ports
+        7 port bits
+       30 cells
+        5   $_ANDNOT_
+        4   $_MUX_
+        2   $_NAND_
+        1   $_NOR_
+        1   $_NOT_
+        1   $_ORNOT_
+        6   $_OR_
+        4   $_SDFF_PP0_
+        1   $_XNOR_
+        5   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFF_PP0_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+95. Executing TECHMAP pass (map to technology primitives).
+
+95.1. Executing Verilog-2005 frontend: /foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+verilog frontend filename /foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Generating RTLIL representation for module `\$_TBUF_'.
+Successfully finished Verilog frontend.
+
+95.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+96. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+97. Executing TECHMAP pass (map to technology primitives).
+
+97.1. Executing Verilog-2005 frontend: /foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+verilog frontend filename /foss/pdks/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Generating RTLIL representation for module `\$_DLATCH_P_'.
+Generating RTLIL representation for module `\$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+97.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+98. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+99. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+99.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\udcounter':
+  mapped 4 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_2 cells.
+{
+   "creator": "Yosys 0.60 (git sha1 5bafeb77d, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+   "invocation": "stat -json -liberty /foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/tmp/0078302df03c4c7788402417ce53884c.lib ",
+   "modules": {
+      "\\udcounter": {
+         "num_wires":         34,
+         "num_wire_bits":     37,
+         "num_pub_wires":     4,
+         "num_pub_wire_bits": 7,
+         "num_ports":         4,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         34,
+         "num_submodules":       0,
+         "area":              85.081600,
+         "sequential_area":    85.081600,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 5,
+            "$_MUX_": 8,
+            "$_NAND_": 2,
+            "$_NOR_": 1,
+            "$_NOT_": 1,
+            "$_ORNOT_": 1,
+            "$_OR_": 6,
+            "$_XNOR_": 1,
+            "$_XOR_": 5,
+            "sky130_fd_sc_hd__dfxtp_2": 4
+         }
+      }
+   },
+      "design": {
+         "num_wires":         34,
+         "num_wire_bits":     37,
+         "num_pub_wires":     4,
+         "num_pub_wire_bits": 7,
+         "num_ports":         4,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         34,
+         "num_submodules":       0,
+         "area":              85.081600,
+         "sequential_area":    85.081600,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 5,
+            "$_MUX_": 8,
+            "$_NAND_": 2,
+            "$_NOR_": 1,
+            "$_NOT_": 1,
+            "$_ORNOT_": 1,
+            "$_OR_": 6,
+            "$_XNOR_": 1,
+            "$_XOR_": 5,
+            "sky130_fd_sc_hd__dfxtp_2": 4
+         }
+      }
+}
+
+100. Printing statistics.
+
+=== udcounter ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       34        - wires
+       37        - wire bits
+        4        - public wires
+        7        - public wire bits
+        4        - ports
+        7        - port bits
+       34   85.082 cells
+        5        -   $_ANDNOT_
+        8        -   $_MUX_
+        2        -   $_NAND_
+        1        -   $_NOR_
+        1        -   $_NOT_
+        1        -   $_ORNOT_
+        6        -   $_OR_
+        1        -   $_XNOR_
+        5        -   $_XOR_
+        4   85.082   sky130_fd_sc_hd__dfxtp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\udcounter': 85.081600
+     of which used for sequential elements: 85.081600 (100.00%)
+
+[INFO] Using generated ABC script '/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/06-yosys-synthesis/AREA_0.abc'…
+
+101. Executing ABC pass (technology mapping using ABC).
+
+101.1. Extracting gate netlist of module `\udcounter' to `/tmp/yosys-abc-bbORxD/input.blif'..
+
+101.1.1. Executed ABC.
+Extracted 30 gates and 37 wires to a netlist network with 6 inputs and 4 outputs.
+Running ABC script: /tmp/yosys-abc-bbORxD/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Dec 21 2025 19:49:10)
+ABC: abc 01> empty
+ABC: abc 01> source /tmp/yosys-abc-bbORxD/abc.script
+ABC: + read_blif /tmp/yosys-abc-bbORxD/input.blif 
+ABC: + read_lib -w /foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/tmp/0078302df03c4c7788402417ce53884c.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.16 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/tmp/0078302df03c4c7788402417ce53884c.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.18 sec
+ABC: Memory =    9.54 MB. Time =     0.18 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2/Y".
+ABC: Setting output load to be 33.442001.
+ABC: + source /foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: Cannot find the default PI driving cell (sky130_fd_sc_hd__inv_2/Y) in the library.
+ABC: WireLoad = "none"  Gates =     16 (  6.2 %)   Cap = 12.6 ff (  0.8 %)   Area =      127.62 ( 93.8 %)   Delay =   896.61 ps  ( 31.2 %)               
+ABC: Path  0 --       1 : 0    5 pi                       A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  16.8 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --      14 : 2    2 sky130_fd_sc_hd__or2_2   A =   6.26  Df = 290.3 -194.4 ps  S =  67.1 ps  Cin =  1.5 ff  Cout =   7.1 ff  Cmax = 299.4 ff  G =  470  
+ABC: Path  2 --      15 : 3    3 sky130_fd_sc_hd__a21o_2  A =   8.76  Df = 530.0 -287.1 ps  S =  70.8 ps  Cin =  2.4 ff  Cout =  11.6 ff  Cmax = 309.5 ff  G =  477  
+ABC: Path  3 --      17 : 3    1 sky130_fd_sc_hd__a21oi_2 A =   8.76  Df = 896.6 -397.7 ps  S = 417.6 ps  Cin =  4.6 ff  Cout =  33.4 ff  Cmax = 128.2 ff  G =  733  
+ABC: Start-point = pi0 (\count [1]).  End-point = po1 ($auto$rtlil.cc:3580:MuxGate$302).
+ABC: netlist                       : i/o =    6/    4  lat =    0  nd =    16  edge =     43  area =127.65  delay = 4.00  lev = 4
+ABC: + write_blif /tmp/yosys-abc-bbORxD/output.blif 
+ABC:                                                                                
+
+101.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:        2
+ABC RESULTS:        internal signals:       27
+ABC RESULTS:           input signals:        6
+ABC RESULTS:          output signals:        4
+Removing temp directory.
+Removing global temp directory.
+
+102. Executing SETUNDEF pass (replace undef values with defined constants).
+
+103. Executing HILOMAP pass (mapping to constant drivers).
+
+104. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+105. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \udcounter..
+Removed 0 unused cells and 36 unused wires.
+<suppressed ~1 debug messages>
+
+106. Executing INSBUF pass (insert buffer cells for connected wires).
+
+107. Executing CHECK pass (checking for obvious problems).
+Checking module udcounter...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.60 (git sha1 5bafeb77d, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+   "invocation": "stat -json -liberty /foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-38-30/tmp/0078302df03c4c7788402417ce53884c.lib ",
+   "modules": {
+      "\\udcounter": {
+         "num_wires":         20,
+         "num_wire_bits":     23,
+         "num_pub_wires":     4,
+         "num_pub_wire_bits": 7,
+         "num_ports":         4,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         20,
+         "num_submodules":       0,
+         "area":              212.704000,
+         "sequential_area":    85.081600,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a21o_2": 1,
+            "sky130_fd_sc_hd__a21oi_2": 4,
+            "sky130_fd_sc_hd__and3_2": 1,
+            "sky130_fd_sc_hd__dfxtp_2": 4,
+            "sky130_fd_sc_hd__inv_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 1,
+            "sky130_fd_sc_hd__nand3_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 1,
+            "sky130_fd_sc_hd__nor3_2": 1,
+            "sky130_fd_sc_hd__o21a_2": 2,
+            "sky130_fd_sc_hd__o22a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 2
+         }
+      }
+   },
+      "design": {
+         "num_wires":         20,
+         "num_wire_bits":     23,
+         "num_pub_wires":     4,
+         "num_pub_wire_bits": 7,
+         "num_ports":         4,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         20,
+         "num_submodules":       0,
+         "area":              212.704000,
+         "sequential_area":    85.081600,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a21o_2": 1,
+            "sky130_fd_sc_hd__a21oi_2": 4,
+            "sky130_fd_sc_hd__and3_2": 1,
+            "sky130_fd_sc_hd__dfxtp_2": 4,
+            "sky130_fd_sc_hd__inv_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 1,
+            "sky130_fd_sc_hd__nand3_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 1,
+            "sky130_fd_sc_hd__nor3_2": 1,
+            "sky130_fd_sc_hd__o21a_2": 2,
+            "sky130_fd_sc_hd__o22a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 2
+         }
+      }
+}
+
+108. Printing statistics.
+
+=== udcounter ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       20        - wires
+       23        - wire bits
+        4        - public wires
+        7        - public wire bits
+        4        - ports
+        7        - port bits
+       20  212.704 cells
+        1    8.758   sky130_fd_sc_hd__a21o_2
+        4   35.034   sky130_fd_sc_hd__a21oi_2
+        1    7.507   sky130_fd_sc_hd__and3_2
+        4   85.082   sky130_fd_sc_hd__dfxtp_2
+        1    3.754   sky130_fd_sc_hd__inv_2
+        1    6.256   sky130_fd_sc_hd__nand2_2
+        1    10.01   sky130_fd_sc_hd__nand3_2
+        1    6.256   sky130_fd_sc_hd__nor2_2
+        1    10.01   sky130_fd_sc_hd__nor3_2
+        2   17.517   sky130_fd_sc_hd__o21a_2
+        1    10.01   sky130_fd_sc_hd__o22a_2
+        2   12.512   sky130_fd_sc_hd__or2_2
+
+   Chip area for module '\udcounter': 212.704000
+     of which used for sequential elements: 85.081600 (40.00%)
+
+109. Executing Verilog backend.
+Dumping module `\udcounter'.
+
+110. Executing JSON backend.
