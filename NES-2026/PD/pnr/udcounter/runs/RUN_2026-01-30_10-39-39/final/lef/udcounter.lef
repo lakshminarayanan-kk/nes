@@ -1,0 +1,113 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO udcounter
+  CLASS BLOCK ;
+  FOREIGN udcounter ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 34.100 BY 44.820 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 32.880 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 32.880 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 27.240 4.000 27.840 ;
+    END
+  END clk
+  PIN count[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met3 ;
+        RECT 30.100 17.040 34.100 17.640 ;
+    END
+  END count[0]
+  PIN count[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met3 ;
+        RECT 30.100 27.240 34.100 27.840 ;
+    END
+  END count[1]
+  PIN count[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 23.840 4.000 24.440 ;
+    END
+  END count[2]
+  PIN count[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met2 ;
+        RECT 12.970 0.000 13.250 4.000 ;
+    END
+  END count[3]
+  PIN rst
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 30.100 20.440 34.100 21.040 ;
+    END
+  END rst
+  PIN up_dn
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 30.100 23.840 34.100 24.440 ;
+    END
+  END up_dn
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 28.710 32.725 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 28.520 32.725 ;
+      LAYER met1 ;
+        RECT 5.520 10.640 28.520 32.880 ;
+      LAYER met2 ;
+        RECT 6.530 4.280 27.050 32.825 ;
+        RECT 6.530 4.000 12.690 4.280 ;
+        RECT 13.530 4.000 27.050 4.280 ;
+      LAYER met3 ;
+        RECT 4.000 28.240 30.100 32.805 ;
+        RECT 4.400 26.840 29.700 28.240 ;
+        RECT 4.000 24.840 30.100 26.840 ;
+        RECT 4.400 23.440 29.700 24.840 ;
+        RECT 4.000 21.440 30.100 23.440 ;
+        RECT 4.000 20.040 29.700 21.440 ;
+        RECT 4.000 18.040 30.100 20.040 ;
+        RECT 4.000 16.640 29.700 18.040 ;
+        RECT 4.000 10.715 30.100 16.640 ;
+  END
+END udcounter
+END LIBRARY
+

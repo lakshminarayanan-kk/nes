@@ -1,0 +1,18 @@
+{
+  "DESIGN_NAME": "picorv32",
+
+  "VERILOG_FILES": "dir::src/picorv32.v",
+
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+
+  "DIE_AREA": "0 0 3000 3000",
+  "CORE_AREA": "200 200 2800 2800",
+
+  "FP_CORE_UTILIZATION": 0.50,
+
+  "MAX_FANOUT_CONSTRAINT": 8,
+
+  "RT_MAX_LAYER": "met4"
+}
+
