@@ -1,6 +1,6 @@
 
 * NGSPICE file created from invstd.ext - technology: sky130A
-.lib /home/umahe/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
 .temp 27
 .global VDD GND
 
