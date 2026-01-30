@@ -1,4 +1,18 @@
 * NGSPICE file created from full_adder_mag.ext - technology: sky130A
+.title Full_Adder
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+.temp 27
+.global VPWR VGND VNB VPB
+
+
+VDD VPWR VGND 1.8
+VSS VGND 0 0
+
+V1 inA VGND PULSE(0 1.8 0u 10n 10n 5u 10u)
+V2 inB VGND PULSE(0 1.8 0u 10n 10n 10u 20u)
+V3 inC VGND PULSE(0 1.8 0u 10n 10n 20u 40u)
+
 
 .subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
 X0 VPWR B a_59_75# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.16655 pd=1.39 as=0.0567 ps=0.69 w=0.42 l=0.15
