@@ -31,7 +31,7 @@ X8 VPWR A a_117_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 p
 X9 a_285_47# A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
 .ends
 
-*.subckt full_adder_mag inA inB inC sum carry VPWR VGND
+.subckt full_adder_mag inA inB inC sum carry VPWR VGND
 Xsky130_fd_sc_hd__and2_1_0 inA inB VGND SUB sky130_fd_sc_hd__or2_1_0/VPB VPWR and2_out
 + sky130_fd_sc_hd__and2_1
 Xsky130_fd_sc_hd__and2_1_1 inC sky130_fd_sc_hd__xor2_1_1/A VGND SUB sky130_fd_sc_hd__or2_1_0/VPB
@@ -42,5 +42,5 @@ Xsky130_fd_sc_hd__xor2_1_0 inA inB VGND SUB sky130_fd_sc_hd__or2_1_0/VPB VPWR sk
 + sky130_fd_sc_hd__xor2_1
 Xsky130_fd_sc_hd__xor2_1_1 sky130_fd_sc_hd__xor2_1_1/A inC VGND SUB sky130_fd_sc_hd__or2_1_0/VPB
 + VPWR sum sky130_fd_sc_hd__xor2_1
-*.ends
+.ends
 
