@@ -1,0 +1,31 @@
+# Read RTL
+read_verilog mux21.v
+
+# Set top module
+hierarchy -top mux21
+
+# Convert processes to logic
+proc
+
+# Optimize logic
+opt
+
+# Technology mapping (generic)
+techmap
+opt
+
+# Map to standard cells using liberty
+abc -liberty /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+#Flatten
+flatten
+# Final cleanup
+opt
+clean
+
+# Print statistics
+stat
+
+# Write gate-level netlist
+write_verilog mux2_netlist.v
+

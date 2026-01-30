@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-39-39/tmp/5ff0733d47004ee2b37007da80af05f1.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/Experiments/pnr/udcounter/runs/RUN_2026-01-30_10-39-39/tmp/5ff0733d47004ee2b37007da80af05f1.bb.v"

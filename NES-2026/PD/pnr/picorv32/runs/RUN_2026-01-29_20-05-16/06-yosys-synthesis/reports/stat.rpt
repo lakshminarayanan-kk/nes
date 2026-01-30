@@ -1,0 +1,84 @@
+179. Printing statistics.
+
+=== picorv32 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     6420        - wires
+     6802        - wire bits
+     1513        - public wires
+     1895        - public wire bits
+       27        - ports
+      409        - port bits
+     6700 8.85E+04 cells
+        2   25.024   sky130_fd_sc_hd__a2111o_2
+       86  860.826   sky130_fd_sc_hd__a211o_2
+        2   25.024   sky130_fd_sc_hd__a211oi_2
+       21  210.202   sky130_fd_sc_hd__a21bo_2
+        3   33.782   sky130_fd_sc_hd__a21boi_2
+      240  2.1E+03   sky130_fd_sc_hd__a21o_2
+      120 1.05E+03   sky130_fd_sc_hd__a21oi_2
+      110 1.24E+03   sky130_fd_sc_hd__a221o_2
+      192 1.92E+03   sky130_fd_sc_hd__a22o_2
+        7   78.826   sky130_fd_sc_hd__a2bb2o_2
+       10  112.608   sky130_fd_sc_hd__a311o_2
+        1   15.014   sky130_fd_sc_hd__a311oi_2
+      118 1.03E+03   sky130_fd_sc_hd__a31o_2
+        5    62.56   sky130_fd_sc_hd__a31oi_2
+       45  506.736   sky130_fd_sc_hd__a32o_2
+        2   22.522   sky130_fd_sc_hd__a41o_2
+      136 1.02E+03   sky130_fd_sc_hd__and2_2
+       34  297.786   sky130_fd_sc_hd__and2b_2
+      116  870.835   sky130_fd_sc_hd__and3_2
+       55  550.528   sky130_fd_sc_hd__and3b_2
+       52  520.499   sky130_fd_sc_hd__and4_2
+       10  112.608   sky130_fd_sc_hd__and4b_2
+        4   50.048   sky130_fd_sc_hd__and4bb_2
+       32  120.115   sky130_fd_sc_hd__buf_1
+        8   40.038   sky130_fd_sc_hd__buf_2
+      106  397.882   sky130_fd_sc_hd__conb_1
+     1597  3.4E+04   sky130_fd_sc_hd__dfxtp_2
+       71  266.506   sky130_fd_sc_hd__inv_2
+     1471 1.66E+04   sky130_fd_sc_hd__mux2_1
+      532  1.2E+04   sky130_fd_sc_hd__mux4_2
+      217 1.36E+03   sky130_fd_sc_hd__nand2_2
+       28  245.235   sky130_fd_sc_hd__nand2b_2
+       14  140.134   sky130_fd_sc_hd__nand3_2
+        1   12.512   sky130_fd_sc_hd__nand4_2
+      220  1376.32   sky130_fd_sc_hd__nor2_2
+       12  120.115   sky130_fd_sc_hd__nor3_2
+        1   12.512   sky130_fd_sc_hd__nor3b_2
+        2   25.024   sky130_fd_sc_hd__nor4_2
+        2   30.029   sky130_fd_sc_hd__nor4b_2
+        1   12.512   sky130_fd_sc_hd__o2111a_2
+        1   15.014   sky130_fd_sc_hd__o2111ai_2
+      158 1.58E+03   sky130_fd_sc_hd__o211a_2
+        1   12.512   sky130_fd_sc_hd__o211ai_2
+      143 1.25E+03   sky130_fd_sc_hd__o21a_2
+       99  867.082   sky130_fd_sc_hd__o21ai_2
+        8   80.077   sky130_fd_sc_hd__o21ba_2
+        7   78.826   sky130_fd_sc_hd__o21bai_2
+       19  213.955   sky130_fd_sc_hd__o221a_2
+       78  780.749   sky130_fd_sc_hd__o22a_2
+       12   135.13   sky130_fd_sc_hd__o2bb2a_2
+        1   15.014   sky130_fd_sc_hd__o2bb2ai_2
+       10  112.608   sky130_fd_sc_hd__o311a_2
+        2   32.531   sky130_fd_sc_hd__o311ai_2
+       24   240.23   sky130_fd_sc_hd__o31a_2
+        2   25.024   sky130_fd_sc_hd__o31ai_2
+        2   22.522   sky130_fd_sc_hd__o32a_2
+        1   16.266   sky130_fd_sc_hd__o32ai_2
+       12  150.144   sky130_fd_sc_hd__o41a_2
+      301 1.88E+03   sky130_fd_sc_hd__or2_2
+       31  232.723   sky130_fd_sc_hd__or3_2
+        9   78.826   sky130_fd_sc_hd__or3b_2
+       20  175.168   sky130_fd_sc_hd__or4_2
+       18  180.173   sky130_fd_sc_hd__or4b_2
+        1   12.512   sky130_fd_sc_hd__or4bb_2
+       36  585.562   sky130_fd_sc_hd__xnor2_2
+       18  292.781   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\picorv32': 88467.347200
+     of which used for sequential elements: 33968.828800 (38.40%)
+
