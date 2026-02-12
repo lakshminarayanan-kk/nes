@@ -1,5 +1,0 @@
-read_lef /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef
-read_lef /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
-#read_db /foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/43-openroad-detailedrouting/picorv32.odb
-read_def /foss/designs/Experiments/pnr/picorv32/runs/RUN_2026-01-29_20-05-16/43-openroad-detailedrouting/picorv32.def
-read_lib /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
