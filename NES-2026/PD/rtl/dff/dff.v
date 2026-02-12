@@ -2,7 +2,7 @@ module dff (
     input  wire clk,
     input  wire rst,
     input  wire d,
-    output q
+    output reg q
 );
 
 always @(posedge clk) begin

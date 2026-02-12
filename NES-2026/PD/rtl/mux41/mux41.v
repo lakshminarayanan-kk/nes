@@ -4,10 +4,10 @@ module mux41 (
     input  wire d2,
     input  wire d3,
     input  wire [1:0] sel,
-    output reg  y,
+    output reg  y
 );
 
-always @() begin
+always @(*) begin
     case (sel)
         2'b00: y = d0;
         2'b01: y = d1;
