@@ -1,0 +1,93 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[88]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[24]$_DFFE_PN0P_/D : -0.212414
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[73]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[9]$_DFFE_PN0P_/D : -0.187947
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[72]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[8]$_DFFE_PN0P_/D : -0.155488
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[146]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[18]$_DFFE_PN0P_/D : -0.151528
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[771]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[3]$_DFFE_PN0P_/D : -0.147987
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[759]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[23]$_DFFE_PN0P_/D : -0.126352
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[70]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[6]$_DFFE_PN0P_/D : -0.125355
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[89]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[25]$_DFFE_PN0P_/D : -0.125263
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[992]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[0]$_DFFE_PN0P_/D : -0.124430
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[84]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[20]$_DFFE_PN0P_/D : -0.120814
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[661]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[21]$_DFFE_PN0P_/D : -0.118931
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[36]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[4]$_DFFE_PN0P_/D : -0.111648
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[53]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[21]$_DFFE_PN0P_/D : -0.110047
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[76]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[12]$_DFFE_PN0P_/D : -0.104124
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[843]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[11]$_DFFE_PN0P_/D : -0.100459
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[34]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[36]$_DFFE_PN0P_/D : -0.096083
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[34]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[2]$_DFFE_PN0P_/D : -0.095545
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[944]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[16]$_DFFE_PN0P_/D : -0.093575
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[47]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[49]$_DFFE_PN0P_/D : -0.087287
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[61]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[29]$_DFFE_PN0P_/D : -0.081499
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[77]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[13]$_DFFE_PN0P_/D : -0.081394
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[53]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[55]$_DFFE_PN0P_/D : -0.081241
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[741]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[5]$_DFFE_PN0P_/D : -0.080272
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[44]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[12]$_DFFE_PN0P_/D : -0.079778
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[59]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[27]$_DFFE_PN0P_/D : -0.073727
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[40]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[42]$_DFFE_PN0P_/D : -0.067517
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[869]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[5]$_DFFE_PN0P_/D : -0.065531
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[91]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[27]$_DFFE_PN0P_/D : -0.062586
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[51]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[53]$_DFFE_PN0P_/D : -0.061072
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[86]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[22]$_DFFE_PN0P_/D : -0.060919
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[975]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[15]$_DFFE_PN0P_/D : -0.059822
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[52]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[54]$_DFFE_PN0P_/D : -0.057694
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[45]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[13]$_DFFE_PN0P_/D : -0.057360
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[135]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[7]$_DFFE_PN0P_/D : -0.050227
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[92]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[28]$_DFFE_PN0P_/D : -0.046277
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[40]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[8]$_DFFE_PN0P_/D : -0.045345
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[521]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[9]$_DFFE_PN0P_/D : -0.043183
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[910]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[14]$_DFFE_PN0P_/D : -0.034141
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[284]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[28]$_DFFE_PN0P_/D : -0.032678
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[58]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[26]$_DFFE_PN0P_/D : -0.031913
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[94]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[30]$_DFFE_PN0P_/D : -0.028811
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[90]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[26]$_DFFE_PN0P_/D : -0.028738
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[68]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[4]$_DFFE_PN0P_/D : -0.027280
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[93]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[29]$_DFFE_PN0P_/D : -0.024377
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[52]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[20]$_DFFE_PN0P_/D : -0.019242
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[63]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[31]$_DFFE_PN0P_/D : -0.013709
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[33]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[35]$_DFFE_PN0P_/D : -0.012924
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[95]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[31]$_DFFE_PN0P_/D : -0.012196
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[49]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[17]$_DFFE_PN0P_/D : -0.008880
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[74]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[10]$_DFFE_PN0P_/D : -0.000704
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[902]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[6]$_DFFE_PN0P_/D : -0.000536
+[setup in-out] irq_fast_i[8] -> instr_addr_o[31] : -34.300365
+[setup in-out] irq_fast_i[8] -> instr_addr_o[29] : -34.166901
+[setup in-out] irq_fast_i[8] -> instr_addr_o[28] : -34.162395
+[setup in-out] irq_fast_i[8] -> instr_addr_o[30] : -34.142498
+[setup in-out] irq_fast_i[8] -> instr_addr_o[4] : -34.064930
+[setup in-out] irq_fast_i[8] -> instr_addr_o[2] : -34.004189
+[setup in-out] irq_fast_i[8] -> instr_addr_o[26] : -33.951721
+[setup in-out] irq_fast_i[8] -> instr_addr_o[21] : -33.930965
+[setup in-out] irq_fast_i[8] -> instr_addr_o[22] : -33.918316
+[setup in-out] irq_fast_i[8] -> instr_addr_o[27] : -33.888958
+[setup in-out] irq_fast_i[8] -> instr_addr_o[23] : -33.887154
+[setup in-out] irq_fast_i[8] -> instr_addr_o[24] : -33.860203
+[setup in-out] irq_fast_i[8] -> instr_addr_o[3] : -33.816475
+[setup in-out] irq_fast_i[8] -> instr_addr_o[17] : -33.803413
+[setup in-out] irq_fast_i[8] -> instr_addr_o[25] : -33.754009
+[setup in-out] irq_fast_i[8] -> instr_addr_o[18] : -33.692013
+[setup in-out] irq_fast_i[8] -> instr_addr_o[20] : -33.659386
+[setup in-out] irq_fast_i[8] -> instr_addr_o[19] : -33.597397
+[setup in-out] irq_fast_i[8] -> instr_addr_o[13] : -33.559273
+[setup in-out] irq_fast_i[8] -> instr_addr_o[15] : -33.553391
+[setup in-out] irq_fast_i[8] -> instr_addr_o[11] : -33.530273
+[setup in-out] irq_fast_i[8] -> instr_addr_o[16] : -33.497158
+[setup in-out] irq_fast_i[8] -> instr_addr_o[10] : -33.418617
+[setup in-out] irq_fast_i[8] -> instr_addr_o[9] : -33.375828
+[setup in-out] irq_fast_i[8] -> instr_addr_o[14] : -33.364555
+[setup in-out] irq_fast_i[8] -> instr_addr_o[12] : -33.341789
+[setup in-out] irq_fast_i[8] -> instr_addr_o[7] : -33.215405
+[setup in-out] irq_fast_i[8] -> instr_addr_o[8] : -33.149384
+[setup in-out] irq_fast_i[8] -> instr_addr_o[6] : -33.117657
+[setup in-out] irq_fast_i[8] -> instr_addr_o[5] : -33.112404
+[setup in-out] irq_fast_i[8] -> instr_req_o : -32.928589
+[setup in-out] irq_fast_i[8] -> core_sleep_o : -32.065712
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 51
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: -0.212414
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 51
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 32
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: 8.366158
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0

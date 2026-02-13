@@ -1,0 +1,15 @@
+
+===========================================================================
+Clock Skew (Hold)
+============================================================================
+Writing metric clock__skew__worst_hold__corner:nom_tt_025C_1v80: 2.033784753728656
+======================= nom_tt_025C_1v80 Corner ===================================
+
+Clock core_clk
+2.728887 source latency if_stage_i.instr_rdata_id_o[20]$_DFFE_PP_/CLK ^
+-0.495103 target latency gen_regfile_ff.register_file_i.rf_reg[207]$_DFFE_PN0P_/CLK ^
+-0.200000 clock uncertainty
+0.000000 CRPR
+--------------
+2.033785 hold skew
+

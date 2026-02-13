@@ -1,0 +1,51 @@
+Clock: core_clk
+Sources: clk_i 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 50.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk             50.000000    0.000000 25.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock core_clk
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+1.039142         network latency gen_regfile_ff.register_file_i.rf_reg[946]$_DFFE_PN0P_/CLK
+        3.896809 network latency cs_registers_i.u_dscratch1_csr.rd_data_o[31]$_DFFE_PN0P_/CLK
+---------------
+1.039142 3.896809 latency
+        2.857667 skew
+
+fall -> rise
+    min     max
+0.000000 0.000000 source latency
+4.024724         network latency if_stage_i.instr_rdata_id_o[10]$_DFFE_PP_/CLK
+        21.063915 network latency cs_registers_i.u_dscratch1_csr.rd_data_o[31]$_DFFE_PN0P_/CLK
+---------------
+4.024724 21.063915 latency
+        17.039192 skew
+
+fall -> fall
+    min     max
+0.000000 0.000000 source latency
+0.909880         network latency gen_regfile_ff.register_file_i.rf_reg[946]$_DFFE_PN0P_/CLK
+        21.923939 network latency cs_registers_i.u_dscratch1_csr.rd_data_o[31]$_DFFE_PN0P_/CLK
+---------------
+0.909880 21.923939 latency
+        21.014059 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+core_clk period_min = 64.83 fmax = 15.43

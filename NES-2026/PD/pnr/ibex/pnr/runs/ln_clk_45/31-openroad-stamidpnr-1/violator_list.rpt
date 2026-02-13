@@ -1,0 +1,61 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[88]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[24]$_DFFE_PN0P_/D : -0.132772
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[867]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[3]$_DFFE_PN0P_/D : -0.116428
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[73]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[9]$_DFFE_PN0P_/D : -0.099983
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[72]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[8]$_DFFE_PN0P_/D : -0.071613
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[695]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[23]$_DFFE_PN0P_/D : -0.067205
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[89]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[25]$_DFFE_PN0P_/D : -0.060659
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[76]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[12]$_DFFE_PN0P_/D : -0.059004
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[70]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[6]$_DFFE_PN0P_/D : -0.058146
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[779]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[11]$_DFFE_PN0P_/D : -0.050055
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[741]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[5]$_DFFE_PN0P_/D : -0.047239
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[521]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[9]$_DFFE_PN0P_/D : -0.042376
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[44]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[12]$_DFFE_PN0P_/D : -0.034623
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[93]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[29]$_DFFE_PN0P_/D : -0.031404
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[928]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[0]$_DFFE_PN0P_/D : -0.027989
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[859]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[27]$_DFFE_PN0P_/D : -0.027531
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[84]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[20]$_DFFE_PN0P_/D : -0.020004
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[946]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[18]$_DFFE_PN0P_/D : -0.007657
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[741]$_DFFE_PN0P_/Q -> id_stage_i.imd_val_q_ex_o[5]$_DFFE_PN0P_/D : -0.007073
+[hold reg-reg] gen_regfile_ff.register_file_i.rf_reg[879]$_DFFE_PN0P_/Q -> ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q[15]$_DFFE_PN0P_/D : -0.002537
+[setup in-out] irq_fast_i[9] -> instr_addr_o[31] : -34.077034
+[setup in-out] irq_fast_i[9] -> instr_addr_o[28] : -33.961750
+[setup in-out] irq_fast_i[9] -> instr_addr_o[4] : -33.961498
+[setup in-out] irq_fast_i[9] -> instr_addr_o[29] : -33.961021
+[setup in-out] irq_fast_i[9] -> instr_addr_o[30] : -33.932911
+[setup in-out] irq_fast_i[9] -> instr_addr_o[2] : -33.855461
+[setup in-out] irq_fast_i[9] -> instr_addr_o[26] : -33.771023
+[setup in-out] irq_fast_i[9] -> instr_addr_o[22] : -33.759403
+[setup in-out] irq_fast_i[9] -> instr_addr_o[21] : -33.736305
+[setup in-out] irq_fast_i[9] -> instr_addr_o[23] : -33.720177
+[setup in-out] irq_fast_i[9] -> instr_addr_o[27] : -33.713947
+[setup in-out] irq_fast_i[9] -> instr_addr_o[17] : -33.674938
+[setup in-out] irq_fast_i[9] -> instr_addr_o[24] : -33.670822
+[setup in-out] irq_fast_i[9] -> instr_addr_o[3] : -33.666161
+[setup in-out] irq_fast_i[9] -> instr_addr_o[25] : -33.569672
+[setup in-out] irq_fast_i[9] -> instr_addr_o[20] : -33.532177
+[setup in-out] irq_fast_i[9] -> instr_addr_o[18] : -33.524269
+[setup in-out] irq_fast_i[9] -> instr_addr_o[19] : -33.398388
+[setup in-out] irq_fast_i[9] -> instr_addr_o[15] : -33.395767
+[setup in-out] irq_fast_i[9] -> instr_addr_o[13] : -33.381954
+[setup in-out] irq_fast_i[9] -> instr_addr_o[11] : -33.372787
+[setup in-out] irq_fast_i[9] -> instr_addr_o[16] : -33.294369
+[setup in-out] irq_fast_i[9] -> instr_addr_o[10] : -33.267704
+[setup in-out] irq_fast_i[9] -> instr_addr_o[12] : -33.231106
+[setup in-out] irq_fast_i[9] -> instr_addr_o[14] : -33.211811
+[setup in-out] irq_fast_i[9] -> instr_addr_o[9] : -33.204380
+[setup in-out] irq_fast_i[9] -> instr_addr_o[7] : -33.063652
+[setup in-out] irq_fast_i[9] -> instr_addr_o[5] : -33.023209
+[setup in-out] irq_fast_i[9] -> instr_addr_o[8] : -33.014191
+[setup in-out] irq_fast_i[9] -> instr_addr_o[6] : -33.002510
+[setup in-out] irq_fast_i[9] -> instr_req_o : -32.890923
+[setup in-out] irq_fast_i[9] -> core_sleep_o : -32.016129
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 19
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: -0.132772
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 19
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 32
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: 8.389066
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0

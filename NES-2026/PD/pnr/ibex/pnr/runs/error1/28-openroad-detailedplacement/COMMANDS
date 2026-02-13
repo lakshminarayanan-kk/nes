@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /foss/designs/ibex/pnr/runs/error1/28-openroad-detailedplacement/or_metrics_out.json /usr/local/lib/python3.12/dist-packages/librelane/scripts/openroad/dpl.tcl

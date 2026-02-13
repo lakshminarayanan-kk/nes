@@ -1,0 +1,162 @@
+Reading OpenROAD database at '/foss/designs/ibex/pnr/runs/error3_fix/34-openroad-globalrouting/ibex_core.odb'…
+Reading library file at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading design constraints file at 'synth.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to met5. 
+-congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0019] Found 248 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 21
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0004] Blockages: 40603
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     199069         94406          52.58%
+met2       Vertical       148515         97793          34.15%
+met3       Horizontal      99485         68634          31.01%
+met4       Vertical        59506         37458          37.05%
+met5       Horizontal      19897          9506          52.22%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 102113
+[INFO GRT-0198] Via related Steiner nodes: 3440
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 134130
+[INFO GRT-0112] Final usage 3D: 533658
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             94406         47646           50.47%             0 /  0 /  0
+met2             97793         49037           50.14%             0 /  0 /  0
+met3             68634         22199           32.34%             0 /  0 /  0
+met4             37458         11124           29.70%             0 /  0 /  0
+met5              9506          1262           13.28%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           307797        131268           42.65%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 1244352 um
+[INFO GRT-0014] Routed nets: 16478
+[INFO GRT-0006] Repairing antennas, iteration 1.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 179 antenna violations.
+[INFO GRT-0015] Inserted 270 diodes.
+[INFO GRT-0009] rerouting 4393 nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 21
+[INFO GRT-0006] Repairing antennas, iteration 2.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 39 antenna violations.
+[INFO GRT-0015] Inserted 55 diodes.
+[INFO GRT-0009] rerouting 159 nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 19
+[INFO GRT-0006] Repairing antennas, iteration 3.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 5 antenna violations.
+[INFO GRT-0015] Inserted 7 diodes.
+[INFO GRT-0009] rerouting 30 nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 16
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          769491.7 u
+legalized HPWL         769491.7 u
+delta HPWL                    0 %
+
+[INFO DPL-0020] Mirrored 6026 instances
+[INFO DPL-0021] HPWL before          769491.7 u
+[INFO DPL-0022] HPWL after           758594.1 u
+[INFO DPL-0023] HPWL delta               -1.4 %
+-congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0019] Found 248 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 21
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0004] Blockages: 40603
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     199069         94400          52.58%
+met2       Vertical       148515         97793          34.15%
+met3       Horizontal      99485         68634          31.01%
+met4       Vertical        59506         37458          37.05%
+met5       Horizontal      19897          9506          52.22%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 102482
+[INFO GRT-0198] Via related Steiner nodes: 3412
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 134826
+[INFO GRT-0112] Final usage 3D: 535800
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             94400         47560           50.38%             0 /  0 /  0
+met2             97793         49182           50.29%             0 /  0 /  0
+met3             68634         22298           32.49%             0 /  0 /  0
+met4             37458         11092           29.61%             0 /  0 /  0
+met5              9506          1190           12.52%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           307791        131322           42.67%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 1246547 um
+[INFO GRT-0014] Routed nets: 16478
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               494    1854.28
+  Tap cell                               6474    8100.27
+  Antenna cell                            332     830.80
+  Buffer                                 1255   10948.00
+  Clock buffer                            279    3936.28
+  Timing Repair Buffer                    933    7367.07
+  Inverter                                208     892.11
+  Clock inverter                          167    2145.81
+  Sequential cell                        1938   50319.51
+  Multi-Input combinational cell        11748   97803.80
+  Total                                 23828  184197.91
+Writing OpenROAD database to '/foss/designs/ibex/pnr/runs/error3_fix/37-openroad-repairantennas/1-diodeinsertion/ibex_core.odb'…
+Writing layout to '/foss/designs/ibex/pnr/runs/error3_fix/37-openroad-repairantennas/1-diodeinsertion/ibex_core.def'…

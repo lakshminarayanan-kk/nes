@@ -1,0 +1,14 @@
+
+===========================================================================
+Clock Skew (Hold)
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+Clock core_clk
+4.744481 source latency cs_registers_i.u_mscratch_csr.rd_data_o[18]$_DFFE_PN0P_/CLK ^
+-1.111051 target latency gen_regfile_ff.register_file_i.rf_reg[946]$_DFFE_PN0P_/CLK ^
+-0.200000 clock uncertainty
+0.000000 CRPR
+--------------
+3.433430 hold skew
+

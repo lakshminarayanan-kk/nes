@@ -1,0 +1,12 @@
+- cell: ibex_core
+  inout: []
+  input:
+  - boot_addr_i[0]
+  - boot_addr_i[1]
+  - boot_addr_i[2]
+  - boot_addr_i[3]
+  - boot_addr_i[4]
+  - boot_addr_i[5]
+  - boot_addr_i[6]
+  - boot_addr_i[7]
+  output: []

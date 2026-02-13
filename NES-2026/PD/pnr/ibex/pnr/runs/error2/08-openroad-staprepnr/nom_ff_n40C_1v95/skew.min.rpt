@@ -1,0 +1,14 @@
+
+===========================================================================
+Clock Skew (Hold)
+============================================================================
+======================= nom_ff_n40C_1v95 Corner ===================================
+
+Clock core_clk
+0.000000 source latency gen_regfile_ff.register_file_i.rf_reg[1000]$_DFFE_PN0P_/CLK ^
+-9.122578 target latency cs_registers_i.mcountinhibit_q[0]$_DFFE_PN0P_/CLK ^
+-0.200000 clock uncertainty
+0.000000 CRPR
+--------------
+-9.322577 hold skew
+

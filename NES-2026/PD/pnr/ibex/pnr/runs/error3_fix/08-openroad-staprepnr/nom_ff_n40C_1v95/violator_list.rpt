@@ -1,0 +1,37 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold reg-reg] core_clock_gate_i.en_latch$_DLATCH_N_/Q -> _25037_/B : -0.057753
+[setup in-out] irq_fast_i[2] -> instr_addr_o[4] : -32.167130
+[setup in-out] irq_fast_i[8] -> instr_addr_o[31] : -32.164288
+[setup in-out] irq_fast_i[2] -> instr_addr_o[28] : -32.152935
+[setup in-out] irq_fast_i[8] -> instr_addr_o[29] : -32.147289
+[setup in-out] irq_fast_i[8] -> instr_addr_o[30] : -32.134201
+[setup in-out] irq_fast_i[8] -> instr_addr_o[2] : -32.109486
+[setup in-out] irq_fast_i[8] -> instr_addr_o[25] : -32.021759
+[setup in-out] irq_fast_i[8] -> instr_addr_o[26] : -32.012112
+[setup in-out] irq_fast_i[2] -> instr_addr_o[3] : -32.004490
+[setup in-out] irq_fast_i[8] -> instr_addr_o[24] : -32.000664
+[setup in-out] irq_fast_i[8] -> instr_addr_o[21] : -31.996717
+[setup in-out] irq_fast_i[8] -> instr_addr_o[27] : -31.993467
+[setup in-out] irq_fast_i[8] -> instr_addr_o[20] : -31.992788
+[setup in-out] irq_fast_i[8] -> instr_addr_o[17] : -31.922970
+[setup in-out] irq_fast_i[8] -> instr_addr_o[22] : -31.918859
+[setup in-out] irq_fast_i[8] -> instr_addr_o[23] : -31.904165
+[setup in-out] irq_fast_i[8] -> instr_addr_o[19] : -31.893379
+[setup in-out] irq_fast_i[8] -> instr_addr_o[15] : -31.850082
+[setup in-out] irq_fast_i[8] -> instr_addr_o[16] : -31.833263
+[setup in-out] irq_fast_i[8] -> instr_addr_o[18] : -31.805830
+[setup in-out] irq_fast_i[8] -> instr_addr_o[14] : -31.764662
+[setup in-out] irq_fast_i[8] -> instr_addr_o[13] : -31.759470
+[setup in-out] irq_fast_i[8] -> instr_addr_o[11] : -31.745792
+[setup in-out] irq_fast_i[8] -> instr_addr_o[9] : -31.739384
+[setup in-out] irq_fast_i[8] -> instr_addr_o[12] : -31.711857
+[setup in-out] irq_fast_i[8] -> instr_addr_o[10] : -31.687613
+[setup in-out] irq_fast_i[8] -> instr_addr_o[5] : -31.608362
+[setup in-out] irq_fast_i[8] -> instr_addr_o[7] : -31.580797
+[setup in-out] irq_fast_i[8] -> instr_addr_o[8] : -31.561584
+[setup in-out] irq_fast_i[8] -> instr_addr_o[6] : -31.539118
+[setup in-out] irq_fast_i[8] -> instr_req_o : -31.428539
+[setup in-out] irq_fast_i[8] -> core_sleep_o : -30.916759

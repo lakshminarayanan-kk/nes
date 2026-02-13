@@ -1,0 +1,1203 @@
+
+Magic 8.3 revision 582 - Compiled on Sun Dec 21 08:00:31 PM CET 2025.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/usr/local/lib/python3.12/dist-packages/librelane/scripts/magic/wrapper.tcl" from command line.
+> lef read /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef
+Reading LEF data from file /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef.
+This action cannot be undone.
+LEF read, Line 82 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 83 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 116 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 118 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 119 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 125 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 126 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 127 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 160 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 168 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 169 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 171 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 210 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 211 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 213 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 214 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 215 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 252 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 253 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 255 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 256 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 257 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 294 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 295 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read: Processed 801 lines.
+> gds read /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: sky130_fd_sc_hd
+Reading "sky130_fd_sc_hd__or4bb_4".
+Reading "sky130_fd_sc_hd__probe_p_8".
+Reading "sky130_fd_sc_hd__probec_p_8".
+Reading "sky130_fd_sc_hd__sdfbbn_1".
+Reading "sky130_fd_sc_hd__sdfbbn_2".
+Reading "sky130_fd_sc_hd__sdfbbp_1".
+Reading "sky130_fd_sc_hd__sdfrbp_1".
+Reading "sky130_fd_sc_hd__sdfrbp_2".
+Reading "sky130_fd_sc_hd__sdfrtn_1".
+Reading "sky130_fd_sc_hd__sdfrtp_1".
+Reading "sky130_fd_sc_hd__sdfrtp_2".
+Reading "sky130_fd_sc_hd__sdfrtp_4".
+Reading "sky130_fd_sc_hd__sdfsbp_1".
+Reading "sky130_fd_sc_hd__sdfsbp_2".
+Reading "sky130_fd_sc_hd__sdfstp_1".
+Reading "sky130_fd_sc_hd__sdfstp_2".
+Reading "sky130_fd_sc_hd__sdfstp_4".
+Reading "sky130_fd_sc_hd__sdfxbp_1".
+Reading "sky130_fd_sc_hd__sdfxbp_2".
+Reading "sky130_fd_sc_hd__sdfxtp_1".
+Reading "sky130_fd_sc_hd__sdfxtp_2".
+Reading "sky130_fd_sc_hd__sdfxtp_4".
+Reading "sky130_fd_sc_hd__sdlclkp_1".
+Reading "sky130_fd_sc_hd__sdlclkp_2".
+Reading "sky130_fd_sc_hd__sdlclkp_4".
+Reading "sky130_fd_sc_hd__sedfxbp_1".
+Reading "sky130_fd_sc_hd__sedfxbp_2".
+Reading "sky130_fd_sc_hd__xnor2_2".
+Reading "sky130_fd_sc_hd__xnor2_1".
+Reading "sky130_fd_sc_hd__tapvpwrvgnd_1".
+Reading "sky130_fd_sc_hd__tapvgnd_1".
+Reading "sky130_fd_sc_hd__tapvgnd2_1".
+Reading "sky130_fd_sc_hd__tap_2".
+Reading "sky130_fd_sc_hd__tap_1".
+Reading "sky130_fd_sc_hd__sedfxtp_4".
+Reading "sky130_fd_sc_hd__sedfxtp_2".
+Reading "sky130_fd_sc_hd__sedfxtp_1".
+Reading "sky130_fd_sc_hd__xnor2_4".
+Reading "sky130_fd_sc_hd__xnor3_1".
+Reading "sky130_fd_sc_hd__xnor3_2".
+Reading "sky130_fd_sc_hd__xnor3_4".
+Reading "sky130_fd_sc_hd__xor2_1".
+Reading "sky130_fd_sc_hd__xor2_2".
+Reading "sky130_fd_sc_hd__xor2_4".
+Reading "sky130_fd_sc_hd__xor3_1".
+Reading "sky130_fd_sc_hd__xor3_2".
+Reading "sky130_fd_sc_hd__xor3_4".
+Reading "sky130_fd_sc_hd__o41a_2".
+Reading "sky130_fd_sc_hd__o41a_4".
+Reading "sky130_fd_sc_hd__o41ai_1".
+Reading "sky130_fd_sc_hd__o41ai_2".
+Reading "sky130_fd_sc_hd__o41ai_4".
+Reading "sky130_fd_sc_hd__o211a_1".
+Reading "sky130_fd_sc_hd__o211a_2".
+Reading "sky130_fd_sc_hd__o211a_4".
+Reading "sky130_fd_sc_hd__o211ai_1".
+Reading "sky130_fd_sc_hd__o211ai_2".
+Reading "sky130_fd_sc_hd__o211ai_4".
+Reading "sky130_fd_sc_hd__o221a_1".
+Reading "sky130_fd_sc_hd__o221a_2".
+Reading "sky130_fd_sc_hd__o221a_4".
+Reading "sky130_fd_sc_hd__o221ai_1".
+Reading "sky130_fd_sc_hd__o221ai_2".
+Reading "sky130_fd_sc_hd__o311a_1".
+Reading "sky130_fd_sc_hd__o311a_2".
+Reading "sky130_fd_sc_hd__o311a_4".
+Reading "sky130_fd_sc_hd__o311ai_0".
+Reading "sky130_fd_sc_hd__o311ai_1".
+Reading "sky130_fd_sc_hd__o221ai_4".
+Reading "sky130_fd_sc_hd__o311ai_2".
+Reading "sky130_fd_sc_hd__o311ai_4".
+Reading "sky130_fd_sc_hd__o2111a_1".
+Reading "sky130_fd_sc_hd__o2111a_2".
+Reading "sky130_fd_sc_hd__o2111a_4".
+Reading "sky130_fd_sc_hd__o2111ai_1".
+Reading "sky130_fd_sc_hd__o2111ai_2".
+Reading "sky130_fd_sc_hd__o2111ai_4".
+Reading "sky130_fd_sc_hd__or2_0".
+Reading "sky130_fd_sc_hd__or2_1".
+Reading "sky130_fd_sc_hd__or2_2".
+Reading "sky130_fd_sc_hd__or2_4".
+Reading "sky130_fd_sc_hd__or2b_1".
+Reading "sky130_fd_sc_hd__or2b_2".
+Reading "sky130_fd_sc_hd__or2b_4".
+Reading "sky130_fd_sc_hd__or3_1".
+Reading "sky130_fd_sc_hd__or3_2".
+Reading "sky130_fd_sc_hd__or3_4".
+Reading "sky130_fd_sc_hd__or3b_4".
+Reading "sky130_fd_sc_hd__or3b_2".
+Reading "sky130_fd_sc_hd__or3b_1".
+Reading "sky130_fd_sc_hd__or4_4".
+Reading "sky130_fd_sc_hd__or4_2".
+Reading "sky130_fd_sc_hd__or4_1".
+Reading "sky130_fd_sc_hd__or4b_4".
+Reading "sky130_fd_sc_hd__or4b_2".
+Reading "sky130_fd_sc_hd__or4b_1".
+Reading "sky130_fd_sc_hd__or4bb_1".
+Reading "sky130_fd_sc_hd__or4bb_2".
+Reading "sky130_fd_sc_hd__nor3_4".
+Reading "sky130_fd_sc_hd__nor3b_1".
+Reading "sky130_fd_sc_hd__nor3b_2".
+Reading "sky130_fd_sc_hd__nor3b_4".
+Reading "sky130_fd_sc_hd__nor4_1".
+Reading "sky130_fd_sc_hd__nor4_2".
+Reading "sky130_fd_sc_hd__nor4_4".
+Reading "sky130_fd_sc_hd__nor4b_1".
+Reading "sky130_fd_sc_hd__nor4b_2".
+Reading "sky130_fd_sc_hd__nor4b_4".
+Reading "sky130_fd_sc_hd__nor4bb_1".
+Reading "sky130_fd_sc_hd__nor4bb_2".
+Reading "sky130_fd_sc_hd__nor4bb_4".
+Moving label "k" from mvpsubdiff to ndiff in cell sky130_fd_sc_hd__nor4bb_4.
+Reading "sky130_fd_sc_hd__o2bb2a_1".
+Reading "sky130_fd_sc_hd__o2bb2a_2".
+Reading "sky130_fd_sc_hd__o2bb2a_4".
+Reading "sky130_fd_sc_hd__o21ai_4".
+Reading "sky130_fd_sc_hd__o21ai_2".
+Reading "sky130_fd_sc_hd__o21ai_1".
+Reading "sky130_fd_sc_hd__o21ai_0".
+Reading "sky130_fd_sc_hd__o21a_4".
+Reading "sky130_fd_sc_hd__o21a_2".
+Reading "sky130_fd_sc_hd__o21a_1".
+Reading "sky130_fd_sc_hd__o2bb2ai_4".
+Reading "sky130_fd_sc_hd__o2bb2ai_2".
+Reading "sky130_fd_sc_hd__o2bb2ai_1".
+Reading "sky130_fd_sc_hd__o21ba_1".
+Reading "sky130_fd_sc_hd__o21ba_2".
+Reading "sky130_fd_sc_hd__o21ba_4".
+Reading "sky130_fd_sc_hd__o21bai_1".
+Reading "sky130_fd_sc_hd__o21bai_2".
+Reading "sky130_fd_sc_hd__o21bai_4".
+Reading "sky130_fd_sc_hd__o22a_1".
+Reading "sky130_fd_sc_hd__o22a_2".
+Reading "sky130_fd_sc_hd__o22a_4".
+Reading "sky130_fd_sc_hd__o22ai_1".
+Reading "sky130_fd_sc_hd__o22ai_2".
+Reading "sky130_fd_sc_hd__o22ai_4".
+Reading "sky130_fd_sc_hd__o31a_1".
+Reading "sky130_fd_sc_hd__o31a_2".
+Reading "sky130_fd_sc_hd__o31a_4".
+Reading "sky130_fd_sc_hd__o31ai_1".
+Reading "sky130_fd_sc_hd__o31ai_2".
+Reading "sky130_fd_sc_hd__o31ai_4".
+Reading "sky130_fd_sc_hd__o32a_1".
+Reading "sky130_fd_sc_hd__o32a_2".
+Reading "sky130_fd_sc_hd__o32a_4".
+Reading "sky130_fd_sc_hd__o32ai_1".
+Reading "sky130_fd_sc_hd__o32ai_2".
+Reading "sky130_fd_sc_hd__o32ai_4".
+Reading "sky130_fd_sc_hd__o41a_1".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_16".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrckapwr_16".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1".
+CIF file read warning: CIF style sky130(): units rescaled by factor of 5 / 1
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2".
+Reading "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4".
+Reading "sky130_fd_sc_hd__nor2_2".
+Reading "sky130_fd_sc_hd__nand2_2".
+Reading "sky130_fd_sc_hd__inv_2".
+Reading "sky130_fd_sc_hd__conb_1".
+Reading "sky130_fd_sc_hd__macro_sparecell".
+Reading "sky130_fd_sc_hd__maj3_1".
+Reading "sky130_fd_sc_hd__maj3_2".
+Reading "sky130_fd_sc_hd__maj3_4".
+Reading "sky130_fd_sc_hd__mux2_1".
+Reading "sky130_fd_sc_hd__mux2_2".
+Reading "sky130_fd_sc_hd__mux2_4".
+Reading "sky130_fd_sc_hd__mux2i_1".
+Reading "sky130_fd_sc_hd__mux2i_2".
+Reading "sky130_fd_sc_hd__mux2_8".
+Reading "sky130_fd_sc_hd__mux2i_4".
+Reading "sky130_fd_sc_hd__mux4_1".
+Reading "sky130_fd_sc_hd__mux4_2".
+Reading "sky130_fd_sc_hd__mux4_4".
+Reading "sky130_fd_sc_hd__nand2_1".
+Reading "sky130_fd_sc_hd__nand2_4".
+Reading "sky130_fd_sc_hd__nand2_8".
+Reading "sky130_fd_sc_hd__nand2b_1".
+Reading "sky130_fd_sc_hd__nand2b_2".
+Reading "sky130_fd_sc_hd__nand2b_4".
+Reading "sky130_fd_sc_hd__nand3_1".
+Reading "sky130_fd_sc_hd__nand3_2".
+Reading "sky130_fd_sc_hd__nand3_4".
+Reading "sky130_fd_sc_hd__nand3b_1".
+Reading "sky130_fd_sc_hd__nand3b_2".
+Reading "sky130_fd_sc_hd__nand3b_4".
+Reading "sky130_fd_sc_hd__nand4_1".
+Reading "sky130_fd_sc_hd__nand4_2".
+Reading "sky130_fd_sc_hd__nand4_4".
+Reading "sky130_fd_sc_hd__nand4b_1".
+Reading "sky130_fd_sc_hd__nand4b_2".
+Reading "sky130_fd_sc_hd__nand4bb_1".
+Reading "sky130_fd_sc_hd__nand4bb_2".
+Reading "sky130_fd_sc_hd__nor2_1".
+Reading "sky130_fd_sc_hd__nor2_4".
+Reading "sky130_fd_sc_hd__nor2_8".
+Reading "sky130_fd_sc_hd__nor2b_1".
+Reading "sky130_fd_sc_hd__nor2b_2".
+Reading "sky130_fd_sc_hd__nor2b_4".
+Reading "sky130_fd_sc_hd__nand4b_4".
+Reading "sky130_fd_sc_hd__nand4bb_4".
+Reading "sky130_fd_sc_hd__nor3_1".
+Reading "sky130_fd_sc_hd__nor3_2".
+Reading "sky130_fd_sc_hd__einvn_2".
+Reading "sky130_fd_sc_hd__einvn_4".
+Reading "sky130_fd_sc_hd__einvn_8".
+Reading "sky130_fd_sc_hd__einvp_1".
+Reading "sky130_fd_sc_hd__einvp_2".
+Reading "sky130_fd_sc_hd__einvp_4".
+Reading "sky130_fd_sc_hd__einvp_8".
+Reading "sky130_fd_sc_hd__fa_1".
+Reading "sky130_fd_sc_hd__fa_2".
+Reading "sky130_fd_sc_hd__fa_4".
+Reading "sky130_fd_sc_hd__fah_1".
+Reading "sky130_fd_sc_hd__fahcin_1".
+Reading "sky130_fd_sc_hd__fahcon_1".
+Reading "sky130_fd_sc_hd__fill_1".
+Reading "sky130_fd_sc_hd__fill_2".
+Reading "sky130_fd_sc_hd__fill_4".
+Reading "sky130_fd_sc_hd__inv_16".
+Reading "sky130_fd_sc_hd__inv_12".
+Reading "sky130_fd_sc_hd__inv_8".
+Reading "sky130_fd_sc_hd__inv_6".
+Reading "sky130_fd_sc_hd__inv_4".
+Reading "sky130_fd_sc_hd__inv_1".
+Reading "sky130_fd_sc_hd__ha_4".
+Reading "sky130_fd_sc_hd__ha_2".
+Reading "sky130_fd_sc_hd__ha_1".
+Reading "sky130_fd_sc_hd__fill_8".
+Reading "sky130_fd_sc_hd__lpflow_bleeder_1".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_1".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_2".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_4".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_8".
+Reading "sky130_fd_sc_hd__lpflow_clkbufkapwr_16".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_1".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_2".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_4".
+Reading "sky130_fd_sc_hd__lpflow_inputiso1n_1".
+Reading "sky130_fd_sc_hd__lpflow_inputiso0p_1".
+Reading "sky130_fd_sc_hd__lpflow_inputiso0n_1".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_12".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_8".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_6".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_4".
+Reading "sky130_fd_sc_hd__lpflow_decapkapwr_3".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_16".
+Reading "sky130_fd_sc_hd__lpflow_clkinvkapwr_8".
+Reading "sky130_fd_sc_hd__lpflow_inputiso1p_1".
+Reading "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_1".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_2".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_4".
+Reading "sky130_fd_sc_hd__lpflow_isobufsrc_8".
+Reading "sky130_fd_sc_hd__dfrbp_2".
+Reading "sky130_fd_sc_hd__dfrtn_1".
+Reading "sky130_fd_sc_hd__dfrtp_1".
+Reading "sky130_fd_sc_hd__dfrtp_2".
+Reading "sky130_fd_sc_hd__dfrtp_4".
+Reading "sky130_fd_sc_hd__dfsbp_1".
+Reading "sky130_fd_sc_hd__dfsbp_2".
+Reading "sky130_fd_sc_hd__dfstp_1".
+Reading "sky130_fd_sc_hd__dfstp_2".
+Reading "sky130_fd_sc_hd__dfstp_4".
+Reading "sky130_fd_sc_hd__dfxtp_1".
+Reading "sky130_fd_sc_hd__dfxtp_2".
+Reading "sky130_fd_sc_hd__diode_2".
+Reading "sky130_fd_sc_hd__dlclkp_1".
+Reading "sky130_fd_sc_hd__dlclkp_2".
+Reading "sky130_fd_sc_hd__dlclkp_4".
+Reading "sky130_fd_sc_hd__dlrbn_1".
+Reading "sky130_fd_sc_hd__dfxbp_1".
+Reading "sky130_fd_sc_hd__dfxbp_2".
+Reading "sky130_fd_sc_hd__dfxtp_4".
+Reading "sky130_fd_sc_hd__dlrbn_2".
+Reading "sky130_fd_sc_hd__dlrbp_1".
+Reading "sky130_fd_sc_hd__dlrbp_2".
+Reading "sky130_fd_sc_hd__dlrtn_1".
+Reading "sky130_fd_sc_hd__dlrtn_2".
+Reading "sky130_fd_sc_hd__dlrtn_4".
+Reading "sky130_fd_sc_hd__dlrtp_1".
+Reading "sky130_fd_sc_hd__dlrtp_2".
+Reading "sky130_fd_sc_hd__dlrtp_4".
+Reading "sky130_fd_sc_hd__dlxbn_1".
+Reading "sky130_fd_sc_hd__dlxbn_2".
+Reading "sky130_fd_sc_hd__dlxbp_1".
+Reading "sky130_fd_sc_hd__dlxtn_1".
+Reading "sky130_fd_sc_hd__dlxtn_2".
+Reading "sky130_fd_sc_hd__dlxtn_4".
+Reading "sky130_fd_sc_hd__dlxtp_1".
+Reading "sky130_fd_sc_hd__dlygate4sd1_1".
+Reading "sky130_fd_sc_hd__dlygate4sd2_1".
+Reading "sky130_fd_sc_hd__dlygate4sd3_1".
+Reading "sky130_fd_sc_hd__dlymetal6s2s_1".
+Reading "sky130_fd_sc_hd__dlymetal6s4s_1".
+Reading "sky130_fd_sc_hd__dlymetal6s6s_1".
+Reading "sky130_fd_sc_hd__ebufn_1".
+Reading "sky130_fd_sc_hd__ebufn_2".
+Reading "sky130_fd_sc_hd__ebufn_4".
+Reading "sky130_fd_sc_hd__ebufn_8".
+Reading "sky130_fd_sc_hd__edfxbp_1".
+Reading "sky130_fd_sc_hd__edfxtp_1".
+Reading "sky130_fd_sc_hd__einvn_0".
+Reading "sky130_fd_sc_hd__einvn_1".
+Reading "sky130_fd_sc_hd__and3b_2".
+Reading "sky130_fd_sc_hd__and3b_4".
+Reading "sky130_fd_sc_hd__and4_1".
+Reading "sky130_fd_sc_hd__and4_2".
+Reading "sky130_fd_sc_hd__and4_4".
+Reading "sky130_fd_sc_hd__and4b_1".
+Reading "sky130_fd_sc_hd__and4b_2".
+Reading "sky130_fd_sc_hd__and4b_4".
+Reading "sky130_fd_sc_hd__and4bb_1".
+Reading "sky130_fd_sc_hd__and4bb_2".
+Reading "sky130_fd_sc_hd__and4bb_4".
+Reading "sky130_fd_sc_hd__buf_1".
+Reading "sky130_fd_sc_hd__buf_2".
+Reading "sky130_fd_sc_hd__buf_4".
+Reading "sky130_fd_sc_hd__buf_6".
+Reading "sky130_fd_sc_hd__buf_8".
+Reading "sky130_fd_sc_hd__buf_12".
+Reading "sky130_fd_sc_hd__bufbuf_8".
+Reading "sky130_fd_sc_hd__bufinv_8".
+Reading "sky130_fd_sc_hd__clkbuf_1".
+Reading "sky130_fd_sc_hd__clkbuf_2".
+Reading "sky130_fd_sc_hd__buf_16".
+Reading "sky130_fd_sc_hd__bufbuf_16".
+Reading "sky130_fd_sc_hd__bufinv_16".
+Reading "sky130_fd_sc_hd__clkbuf_4".
+Reading "sky130_fd_sc_hd__clkbuf_8".
+Reading "sky130_fd_sc_hd__clkbuf_16".
+Reading "sky130_fd_sc_hd__clkdlybuf4s15_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s15_2".
+Reading "sky130_fd_sc_hd__clkdlybuf4s18_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s18_2".
+Reading "sky130_fd_sc_hd__clkdlybuf4s25_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s25_2".
+Reading "sky130_fd_sc_hd__decap_3".
+Reading "sky130_fd_sc_hd__clkinvlp_4".
+Reading "sky130_fd_sc_hd__clkinvlp_2".
+Reading "sky130_fd_sc_hd__clkinv_16".
+Reading "sky130_fd_sc_hd__clkinv_8".
+Reading "sky130_fd_sc_hd__clkinv_4".
+Reading "sky130_fd_sc_hd__clkinv_2".
+Reading "sky130_fd_sc_hd__clkinv_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s50_2".
+Reading "sky130_fd_sc_hd__clkdlybuf4s50_1".
+Reading "sky130_fd_sc_hd__decap_4".
+Reading "sky130_fd_sc_hd__decap_6".
+Reading "sky130_fd_sc_hd__decap_8".
+Reading "sky130_fd_sc_hd__decap_12".
+Reading "sky130_fd_sc_hd__dfbbn_1".
+Reading "sky130_fd_sc_hd__dfbbn_2".
+Reading "sky130_fd_sc_hd__dfbbp_1".
+Reading "sky130_fd_sc_hd__dfrbp_1".
+Reading "sky130_fd_sc_hd__a31oi_2".
+Reading "sky130_fd_sc_hd__a31oi_4".
+Reading "sky130_fd_sc_hd__a32o_1".
+Reading "sky130_fd_sc_hd__a32o_2".
+Reading "sky130_fd_sc_hd__a32o_4".
+Reading "sky130_fd_sc_hd__a32oi_1".
+Reading "sky130_fd_sc_hd__a32oi_2".
+Reading "sky130_fd_sc_hd__a32oi_4".
+Reading "sky130_fd_sc_hd__a41o_1".
+Reading "sky130_fd_sc_hd__a211oi_2".
+Reading "sky130_fd_sc_hd__a211oi_1".
+Reading "sky130_fd_sc_hd__a211o_4".
+Reading "sky130_fd_sc_hd__a211o_2".
+Reading "sky130_fd_sc_hd__a211o_1".
+Reading "sky130_fd_sc_hd__a41oi_4".
+Reading "sky130_fd_sc_hd__a41oi_2".
+Reading "sky130_fd_sc_hd__a41oi_1".
+Reading "sky130_fd_sc_hd__a41o_4".
+Reading "sky130_fd_sc_hd__a41o_2".
+Reading "sky130_fd_sc_hd__a211oi_4".
+Reading "sky130_fd_sc_hd__a221o_1".
+Reading "sky130_fd_sc_hd__a221o_2".
+Reading "sky130_fd_sc_hd__a221o_4".
+Reading "sky130_fd_sc_hd__a221oi_1".
+Reading "sky130_fd_sc_hd__a221oi_2".
+Reading "sky130_fd_sc_hd__a221oi_4".
+Reading "sky130_fd_sc_hd__a222oi_1".
+Reading "sky130_fd_sc_hd__a311o_1".
+Reading "sky130_fd_sc_hd__a311o_2".
+Reading "sky130_fd_sc_hd__a311o_4".
+Reading "sky130_fd_sc_hd__a311oi_1".
+Reading "sky130_fd_sc_hd__a311oi_2".
+Reading "sky130_fd_sc_hd__a311oi_4".
+Reading "sky130_fd_sc_hd__a2111o_1".
+Reading "sky130_fd_sc_hd__a2111o_2".
+Reading "sky130_fd_sc_hd__a2111o_4".
+Reading "sky130_fd_sc_hd__a2111oi_0".
+Reading "sky130_fd_sc_hd__a2111oi_1".
+CIF file read warning: Input off lambda grid by 2/5; snapped to grid.
+Reading "sky130_fd_sc_hd__a2111oi_2".
+Reading "sky130_fd_sc_hd__and2_0".
+Reading "sky130_fd_sc_hd__and2_1".
+Reading "sky130_fd_sc_hd__and2_2".
+Reading "sky130_fd_sc_hd__and2_4".
+Reading "sky130_fd_sc_hd__and2b_1".
+Reading "sky130_fd_sc_hd__and2b_2".
+Reading "sky130_fd_sc_hd__and2b_4".
+Reading "sky130_fd_sc_hd__a2111oi_4".
+Reading "sky130_fd_sc_hd__and3_1".
+Reading "sky130_fd_sc_hd__and3_2".
+Reading "sky130_fd_sc_hd__and3_4".
+Reading "sky130_fd_sc_hd__and3b_1".
+Reading "sky130_ef_sc_hd__fill_4".
+Reading "sky130_ef_sc_hd__fill_2".
+Reading "sky130_ef_sc_hd__decap_80_12".
+Reading "sky130_fd_sc_hd__a2bb2o_1".
+Reading "sky130_ef_sc_hd__fill_12".
+Reading "sky130_ef_sc_hd__fill_8".
+Reading "sky130_ef_sc_hd__decap_60_12".
+Reading "sky130_ef_sc_hd__decap_40_12".
+Reading "sky130_ef_sc_hd__decap_20_12".
+Reading "sky130_ef_sc_hd__decap_12".
+Reading "sky130_fd_sc_hd__a2bb2o_2".
+Reading "sky130_fd_sc_hd__a2bb2o_4".
+Reading "sky130_fd_sc_hd__a2bb2oi_1".
+Reading "sky130_fd_sc_hd__a2bb2oi_2".
+Reading "sky130_fd_sc_hd__a2bb2oi_4".
+Reading "sky130_fd_sc_hd__a21bo_1".
+Reading "sky130_fd_sc_hd__a21bo_2".
+Reading "sky130_fd_sc_hd__a21bo_4".
+Reading "sky130_fd_sc_hd__a21boi_0".
+Reading "sky130_fd_sc_hd__a21o_1".
+Reading "sky130_fd_sc_hd__a21boi_4".
+Reading "sky130_fd_sc_hd__a21oi_2".
+Reading "sky130_fd_sc_hd__a21oi_1".
+Reading "sky130_fd_sc_hd__a21o_4".
+Reading "sky130_fd_sc_hd__a21o_2".
+Reading "sky130_fd_sc_hd__a22o_1".
+Reading "sky130_fd_sc_hd__a21oi_4".
+Reading "sky130_fd_sc_hd__a21boi_2".
+Reading "sky130_fd_sc_hd__a21boi_1".
+Reading "sky130_fd_sc_hd__a22o_2".
+Reading "sky130_fd_sc_hd__a22o_4".
+Reading "sky130_fd_sc_hd__a22oi_1".
+Reading "sky130_fd_sc_hd__a22oi_2".
+Reading "sky130_fd_sc_hd__a22oi_4".
+Reading "sky130_fd_sc_hd__a31o_1".
+Reading "sky130_fd_sc_hd__a31o_2".
+Reading "sky130_fd_sc_hd__a31o_4".
+Reading "sky130_fd_sc_hd__a31oi_1".
+Cell (REFRESHLAYOUT?) couldn't be read
+No such file or directory
+Creating new cell
+> def read /foss/designs/ibex/pnr/runs/RUN_2026-02-06_04-48-35/48-odb-cellfrequencytables/ibex_core.def -noblockage -labels
+Reading DEF data from file /foss/designs/ibex/pnr/runs/RUN_2026-02-06_04-48-35/48-odb-cellfrequencytables/ibex_core.def.
+This action cannot be undone.
+  Processed 4 vias total.
+  Processed 58033 subcell instances total.
+  Processed 266 pins total.
+  Processed 2 special nets total.
+  Processed 16470 nets total.
+DEF read: Processed 393820 lines.
+Moving label "_00073_" from metal1 to viali in cell ibex_core.
+Moving label "_00127_" from metal1 to via1 in cell ibex_core.
+Moving label "_00128_" from metal1 to via1 in cell ibex_core.
+Moving label "_00213_" from metal1 to via1 in cell ibex_core.
+Moving label "_00254_" from metal1 to via1 in cell ibex_core.
+Moving label "_00384_" from metal1 to via1 in cell ibex_core.
+Moving label "_00546_" from metal2 to via1 in cell ibex_core.
+Moving label "_00622_" from metal1 to via1 in cell ibex_core.
+Moving label "_00637_" from metal2 to via1 in cell ibex_core.
+Moving label "_00710_" from metal1 to via1 in cell ibex_core.
+Moving label "_00814_" from metal1 to via1 in cell ibex_core.
+Moving label "_00926_" from metal2 to via1 in cell ibex_core.
+Moving label "_01031_" from metal1 to via1 in cell ibex_core.
+Moving label "_01040_" from metal1 to via1 in cell ibex_core.
+Moving label "_01175_" from metal1 to viali in cell ibex_core.
+Moving label "_01339_" from metal1 to via1 in cell ibex_core.
+Moving label "_01509_" from metal2 to via1 in cell ibex_core.
+Moving label "_01516_" from metal1 to via1 in cell ibex_core.
+Moving label "_01663_" from metal4 to via4 in cell ibex_core.
+Moving label "_01701_" from metal2 to via2 in cell ibex_core.
+Moving label "_01706_" from metal1 to via1 in cell ibex_core.
+Moving label "_01754_" from metal1 to via1 in cell ibex_core.
+Moving label "_01814_" from metal1 to via1 in cell ibex_core.
+Moving label "_01843_" from metal2 to via2 in cell ibex_core.
+Moving label "_01852_" from metal2 to via2 in cell ibex_core.
+Moving label "_01863_" from metal2 to via1 in cell ibex_core.
+Moving label "_01877_" from metal1 to via1 in cell ibex_core.
+Moving label "_01882_" from metal1 to viali in cell ibex_core.
+Moving label "_01901_" from metal2 to via2 in cell ibex_core.
+Moving label "_01988_" from metal2 to via2 in cell ibex_core.
+Moving label "_02015_" from metal2 to via2 in cell ibex_core.
+Moving label "_02093_" from metal1 to via1 in cell ibex_core.
+Moving label "_02148_" from metal1 to via1 in cell ibex_core.
+Moving label "_02169_" from metal1 to via1 in cell ibex_core.
+Moving label "_02227_" from metal1 to via1 in cell ibex_core.
+Moving label "_02231_" from metal2 to via2 in cell ibex_core.
+Moving label "_02232_" from metal2 to via2 in cell ibex_core.
+Moving label "_02233_" from metal2 to via2 in cell ibex_core.
+Moving label "_02242_" from metal1 to via1 in cell ibex_core.
+Moving label "_02268_" from metal2 to via1 in cell ibex_core.
+Moving label "_02326_" from metal1 to via1 in cell ibex_core.
+Moving label "_02357_" from metal2 to via2 in cell ibex_core.
+Moving label "_02358_" from metal2 to via2 in cell ibex_core.
+Moving label "_02369_" from metal1 to via1 in cell ibex_core.
+Moving label "_02372_" from metal1 to viali in cell ibex_core.
+Moving label "_02376_" from metal1 to viali in cell ibex_core.
+Moving label "_02377_" from metal2 to via2 in cell ibex_core.
+Moving label "_02381_" from metal2 to via2 in cell ibex_core.
+Moving label "_02399_" from metal1 to via1 in cell ibex_core.
+Moving label "_02466_" from metal2 to via2 in cell ibex_core.
+Moving label "_02470_" from metal2 to via2 in cell ibex_core.
+Moving label "_02513_" from metal1 to viali in cell ibex_core.
+Moving label "_02523_" from metal2 to via2 in cell ibex_core.
+Moving label "_02588_" from metal1 to via1 in cell ibex_core.
+Moving label "_02624_" from metal1 to viali in cell ibex_core.
+Moving label "_02676_" from metal1 to viali in cell ibex_core.
+Moving label "_02685_" from metal3 to via3 in cell ibex_core.
+Moving label "_02695_" from metal2 to via1 in cell ibex_core.
+Moving label "_02721_" from metal1 to via1 in cell ibex_core.
+Moving label "_02776_" from metal2 to via2 in cell ibex_core.
+Moving label "_02819_" from metal1 to viali in cell ibex_core.
+Moving label "_02826_" from metal2 to via2 in cell ibex_core.
+Moving label "_02842_" from metal2 to via2 in cell ibex_core.
+Moving label "_02906_" from metal2 to via2 in cell ibex_core.
+Moving label "_02958_" from metal2 to via1 in cell ibex_core.
+Moving label "_02963_" from metal2 to via2 in cell ibex_core.
+Moving label "_03022_" from metal1 to via1 in cell ibex_core.
+Moving label "_03046_" from metal2 to via2 in cell ibex_core.
+Moving label "_03055_" from metal1 to via1 in cell ibex_core.
+Moving label "_03086_" from metal2 to via2 in cell ibex_core.
+Moving label "_03101_" from metal1 to viali in cell ibex_core.
+Moving label "_03124_" from metal2 to via2 in cell ibex_core.
+Moving label "_03138_" from metal2 to via2 in cell ibex_core.
+Moving label "_03170_" from metal1 to via1 in cell ibex_core.
+Moving label "_03217_" from metal1 to via1 in cell ibex_core.
+Moving label "_03222_" from metal1 to via1 in cell ibex_core.
+Moving label "_03231_" from metal2 to via2 in cell ibex_core.
+Moving label "_03281_" from metal2 to via2 in cell ibex_core.
+Moving label "_03353_" from metal1 to via1 in cell ibex_core.
+Moving label "_03365_" from metal2 to via2 in cell ibex_core.
+Moving label "_03367_" from metal2 to via2 in cell ibex_core.
+Moving label "_03391_" from metal1 to via1 in cell ibex_core.
+Moving label "_03468_" from metal1 to viali in cell ibex_core.
+Moving label "_03469_" from metal1 to viali in cell ibex_core.
+Moving label "_03487_" from metal1 to viali in cell ibex_core.
+Moving label "_03508_" from metal1 to via1 in cell ibex_core.
+Moving label "_03513_" from metal1 to via1 in cell ibex_core.
+Moving label "_03552_" from metal1 to via1 in cell ibex_core.
+Moving label "_03577_" from metal1 to viali in cell ibex_core.
+Moving label "_03594_" from metal1 to via1 in cell ibex_core.
+Moving label "_03601_" from metal1 to via1 in cell ibex_core.
+Moving label "_03624_" from metal1 to via1 in cell ibex_core.
+Moving label "_03705_" from metal1 to viali in cell ibex_core.
+Moving label "_03719_" from metal1 to via1 in cell ibex_core.
+Moving label "_03722_" from metal2 to via2 in cell ibex_core.
+Moving label "_03730_" from metal1 to viali in cell ibex_core.
+Moving label "_03745_" from metal2 to via2 in cell ibex_core.
+Moving label "_03747_" from metal2 to via2 in cell ibex_core.
+Moving label "_03781_" from metal1 to viali in cell ibex_core.
+Moving label "_03812_" from metal1 to via1 in cell ibex_core.
+Moving label "_03844_" from metal1 to viali in cell ibex_core.
+Moving label "_03862_" from metal1 to via1 in cell ibex_core.
+Moving label "_03902_" from metal1 to via1 in cell ibex_core.
+Moving label "_03945_" from metal2 to via2 in cell ibex_core.
+Moving label "_04005_" from metal1 to via1 in cell ibex_core.
+Moving label "_04006_" from metal1 to via1 in cell ibex_core.
+Moving label "_04102_" from metal2 to via2 in cell ibex_core.
+Moving label "_04114_" from metal2 to via2 in cell ibex_core.
+Moving label "_04208_" from metal1 to via1 in cell ibex_core.
+Moving label "_04218_" from metal2 to via2 in cell ibex_core.
+Moving label "_04226_" from metal2 to via2 in cell ibex_core.
+Moving label "_04229_" from metal1 to via1 in cell ibex_core.
+Moving label "_04251_" from metal1 to viali in cell ibex_core.
+Moving label "_04256_" from metal1 to viali in cell ibex_core.
+Moving label "_04270_" from metal1 to viali in cell ibex_core.
+Moving label "_04289_" from metal1 to via1 in cell ibex_core.
+Moving label "_04293_" from metal1 to via1 in cell ibex_core.
+Moving label "_04327_" from metal2 to via1 in cell ibex_core.
+Moving label "_04343_" from metal1 to via1 in cell ibex_core.
+Moving label "_04358_" from metal1 to via1 in cell ibex_core.
+Moving label "_04414_" from metal2 to via2 in cell ibex_core.
+Moving label "_04508_" from metal2 to via2 in cell ibex_core.
+Moving label "_04518_" from metal2 to via2 in cell ibex_core.
+Moving label "_04527_" from metal1 to via1 in cell ibex_core.
+Moving label "_04592_" from metal2 to via1 in cell ibex_core.
+Moving label "_04693_" from metal2 to via2 in cell ibex_core.
+Moving label "_04700_" from metal1 to via1 in cell ibex_core.
+Moving label "_04710_" from metal1 to viali in cell ibex_core.
+Moving label "_04717_" from metal2 to via1 in cell ibex_core.
+Moving label "_04723_" from metal2 to via2 in cell ibex_core.
+Moving label "_04728_" from metal1 to viali in cell ibex_core.
+Moving label "_04734_" from metal2 to via2 in cell ibex_core.
+Moving label "_04747_" from metal1 to via1 in cell ibex_core.
+Moving label "_04842_" from metal1 to viali in cell ibex_core.
+Moving label "_04844_" from metal1 to via1 in cell ibex_core.
+Moving label "_04855_" from metal1 to viali in cell ibex_core.
+Moving label "_04865_" from metal1 to via1 in cell ibex_core.
+Moving label "_04871_" from metal2 to via2 in cell ibex_core.
+Moving label "_04877_" from metal1 to viali in cell ibex_core.
+Moving label "_04909_" from metal3 to via3 in cell ibex_core.
+Moving label "_04931_" from metal1 to viali in cell ibex_core.
+Moving label "_04947_" from metal2 to via2 in cell ibex_core.
+Moving label "_04950_" from metal2 to via2 in cell ibex_core.
+Moving label "_04960_" from metal1 to viali in cell ibex_core.
+Moving label "_04975_" from metal1 to via1 in cell ibex_core.
+Moving label "_04985_" from metal2 to via2 in cell ibex_core.
+Moving label "_04996_" from metal1 to viali in cell ibex_core.
+Moving label "_05006_" from metal2 to via2 in cell ibex_core.
+Moving label "_05068_" from metal2 to via1 in cell ibex_core.
+Moving label "_05149_" from metal1 to viali in cell ibex_core.
+Moving label "_05156_" from metal1 to viali in cell ibex_core.
+Moving label "_05159_" from metal2 to via2 in cell ibex_core.
+Moving label "_05186_" from metal1 to viali in cell ibex_core.
+Moving label "_05244_" from metal1 to viali in cell ibex_core.
+Moving label "_05248_" from metal2 to via1 in cell ibex_core.
+Moving label "_05263_" from metal1 to viali in cell ibex_core.
+Moving label "_05277_" from metal1 to viali in cell ibex_core.
+Moving label "_05304_" from metal3 to via2 in cell ibex_core.
+Moving label "_05318_" from metal2 to via1 in cell ibex_core.
+Moving label "_05341_" from metal3 to via3 in cell ibex_core.
+Moving label "_05411_" from metal2 to via2 in cell ibex_core.
+Moving label "_05512_" from metal1 to viali in cell ibex_core.
+Moving label "_05527_" from metal2 to via2 in cell ibex_core.
+Moving label "_05555_" from metal2 to via2 in cell ibex_core.
+Moving label "_05569_" from metal1 to viali in cell ibex_core.
+Moving label "_05620_" from metal1 to viali in cell ibex_core.
+Moving label "_05635_" from metal2 to via2 in cell ibex_core.
+Moving label "_05638_" from metal2 to via2 in cell ibex_core.
+Moving label "_05716_" from metal1 to viali in cell ibex_core.
+Moving label "_05724_" from metal1 to viali in cell ibex_core.
+Moving label "_05829_" from metal3 to via3 in cell ibex_core.
+Moving label "_05892_" from metal1 to viali in cell ibex_core.
+Moving label "_06054_" from metal1 to via1 in cell ibex_core.
+Moving label "_06121_" from metal2 to via1 in cell ibex_core.
+Moving label "_06157_" from metal1 to via1 in cell ibex_core.
+Moving label "_06201_" from metal1 to via1 in cell ibex_core.
+Moving label "_06294_" from metal1 to via1 in cell ibex_core.
+Moving label "_06300_" from metal2 to via1 in cell ibex_core.
+Moving label "_06305_" from metal1 to via1 in cell ibex_core.
+Moving label "_06339_" from metal1 to via1 in cell ibex_core.
+Moving label "_06367_" from metal3 to via3 in cell ibex_core.
+Moving label "_06373_" from metal2 to via2 in cell ibex_core.
+Moving label "_06433_" from metal3 to via3 in cell ibex_core.
+Moving label "_06438_" from metal1 to viali in cell ibex_core.
+Moving label "_06444_" from metal1 to viali in cell ibex_core.
+Moving label "_06471_" from metal1 to viali in cell ibex_core.
+Moving label "_06517_" from metal2 to via2 in cell ibex_core.
+Moving label "_06531_" from metal1 to via1 in cell ibex_core.
+Moving label "_06640_" from metal1 to via1 in cell ibex_core.
+Moving label "_06663_" from metal1 to viali in cell ibex_core.
+Moving label "_06678_" from metal1 to viali in cell ibex_core.
+Moving label "_06688_" from metal1 to viali in cell ibex_core.
+Moving label "_06713_" from metal1 to viali in cell ibex_core.
+Moving label "_06725_" from metal2 to via2 in cell ibex_core.
+Moving label "_06746_" from metal2 to via2 in cell ibex_core.
+Moving label "_06747_" from metal2 to via2 in cell ibex_core.
+Moving label "_06802_" from metal1 to via1 in cell ibex_core.
+Moving label "_06806_" from metal2 to via1 in cell ibex_core.
+Moving label "_06875_" from metal2 to via1 in cell ibex_core.
+Moving label "_06900_" from metal3 to via3 in cell ibex_core.
+Moving label "_06923_" from metal2 to via1 in cell ibex_core.
+Moving label "_06932_" from metal1 to viali in cell ibex_core.
+Moving label "_06948_" from metal2 to via2 in cell ibex_core.
+Moving label "_06949_" from metal1 to via1 in cell ibex_core.
+Moving label "_06955_" from metal2 to via2 in cell ibex_core.
+Moving label "_06960_" from metal1 to viali in cell ibex_core.
+Moving label "_06962_" from metal1 to viali in cell ibex_core.
+Moving label "_06987_" from metal1 to viali in cell ibex_core.
+Moving label "_06990_" from metal1 to via1 in cell ibex_core.
+Moving label "_06999_" from metal3 to via3 in cell ibex_core.
+Moving label "_07001_" from metal1 to via1 in cell ibex_core.
+Moving label "_07008_" from metal1 to viali in cell ibex_core.
+Moving label "_07112_" from metal2 to via2 in cell ibex_core.
+Moving label "_07144_" from metal1 to via1 in cell ibex_core.
+Moving label "_07188_" from metal2 to via2 in cell ibex_core.
+Moving label "_07268_" from metal2 to via2 in cell ibex_core.
+Moving label "_07291_" from metal2 to via2 in cell ibex_core.
+Moving label "_07304_" from metal2 to via2 in cell ibex_core.
+Moving label "_07330_" from metal2 to via2 in cell ibex_core.
+Moving label "_07341_" from metal2 to via2 in cell ibex_core.
+Moving label "_07362_" from metal1 to viali in cell ibex_core.
+Moving label "_07363_" from metal2 to via2 in cell ibex_core.
+Moving label "_07408_" from metal1 to viali in cell ibex_core.
+Moving label "_07559_" from metal1 to viali in cell ibex_core.
+Moving label "_07561_" from metal2 to via2 in cell ibex_core.
+Moving label "_07568_" from metal1 to via1 in cell ibex_core.
+Moving label "_07569_" from metal2 to via2 in cell ibex_core.
+Moving label "_07576_" from metal2 to via2 in cell ibex_core.
+Moving label "_07637_" from metal1 to via1 in cell ibex_core.
+Moving label "_07653_" from metal2 to via2 in cell ibex_core.
+Moving label "_07656_" from metal2 to via2 in cell ibex_core.
+Moving label "_07657_" from metal2 to via2 in cell ibex_core.
+Moving label "_07729_" from metal3 to via3 in cell ibex_core.
+Moving label "_07750_" from metal2 to via2 in cell ibex_core.
+Moving label "_07780_" from metal2 to via1 in cell ibex_core.
+Moving label "_07848_" from metal2 to via2 in cell ibex_core.
+Moving label "_07852_" from metal2 to via2 in cell ibex_core.
+Moving label "_07900_" from metal2 to via2 in cell ibex_core.
+Moving label "_07939_" from metal2 to via2 in cell ibex_core.
+Moving label "_07951_" from metal2 to via2 in cell ibex_core.
+Moving label "_07961_" from metal2 to via2 in cell ibex_core.
+Moving label "_08041_" from metal2 to via2 in cell ibex_core.
+Moving label "_08045_" from metal2 to via2 in cell ibex_core.
+Moving label "_08047_" from metal3 to via2 in cell ibex_core.
+Moving label "_08051_" from metal2 to via1 in cell ibex_core.
+Moving label "_08064_" from metal2 to via2 in cell ibex_core.
+Moving label "_08072_" from metal2 to via2 in cell ibex_core.
+Moving label "_08083_" from metal1 to via1 in cell ibex_core.
+Moving label "_08088_" from metal1 to via1 in cell ibex_core.
+Moving label "_08091_" from metal2 to via2 in cell ibex_core.
+Moving label "_08148_" from metal2 to via2 in cell ibex_core.
+Moving label "_08185_" from metal2 to via2 in cell ibex_core.
+Moving label "_08187_" from metal3 to via2 in cell ibex_core.
+Moving label "_08188_" from metal2 to via2 in cell ibex_core.
+Moving label "_08207_" from metal2 to via2 in cell ibex_core.
+Moving label "_08212_" from metal2 to via2 in cell ibex_core.
+Moving label "_08223_" from metal3 to via3 in cell ibex_core.
+Moving label "_08259_" from metal2 to via2 in cell ibex_core.
+Moving label "_08285_" from metal3 to via3 in cell ibex_core.
+Moving label "_08303_" from metal2 to via2 in cell ibex_core.
+Moving label "_08312_" from metal1 to via1 in cell ibex_core.
+Moving label "_08409_" from metal2 to via2 in cell ibex_core.
+Moving label "_08420_" from metal3 to via3 in cell ibex_core.
+Moving label "_08421_" from metal2 to via2 in cell ibex_core.
+Moving label "_08442_" from metal2 to via2 in cell ibex_core.
+Moving label "_08461_" from metal3 to via3 in cell ibex_core.
+Moving label "_08516_" from metal2 to via2 in cell ibex_core.
+Moving label "_08531_" from metal2 to via2 in cell ibex_core.
+Moving label "_08547_" from metal2 to via1 in cell ibex_core.
+Moving label "_08583_" from metal2 to via2 in cell ibex_core.
+Moving label "_08584_" from metal2 to via2 in cell ibex_core.
+Moving label "_08596_" from metal2 to via2 in cell ibex_core.
+Moving label "_08611_" from metal2 to via2 in cell ibex_core.
+Moving label "_08614_" from metal1 to via1 in cell ibex_core.
+Moving label "_08617_" from metal1 to viali in cell ibex_core.
+Moving label "_08647_" from metal2 to via2 in cell ibex_core.
+Moving label "_08661_" from metal2 to via2 in cell ibex_core.
+Moving label "_08675_" from metal3 to via3 in cell ibex_core.
+Moving label "_08682_" from metal2 to via2 in cell ibex_core.
+Moving label "_08694_" from metal2 to via2 in cell ibex_core.
+Moving label "_08703_" from metal1 to viali in cell ibex_core.
+Moving label "_08739_" from metal2 to via2 in cell ibex_core.
+Moving label "_08764_" from metal3 to via3 in cell ibex_core.
+Moving label "_08765_" from metal2 to via2 in cell ibex_core.
+Moving label "_08797_" from metal3 to via3 in cell ibex_core.
+Moving label "_08799_" from metal1 to viali in cell ibex_core.
+Moving label "_08813_" from metal2 to via2 in cell ibex_core.
+Moving label "_08828_" from metal2 to via2 in cell ibex_core.
+Moving label "_08848_" from metal1 to via1 in cell ibex_core.
+Moving label "_08850_" from metal3 to via3 in cell ibex_core.
+Moving label "_08887_" from metal3 to via3 in cell ibex_core.
+Moving label "_08890_" from metal3 to via3 in cell ibex_core.
+Moving label "_08891_" from metal2 to via2 in cell ibex_core.
+Moving label "_08900_" from metal2 to via2 in cell ibex_core.
+Moving label "_08901_" from metal1 to via1 in cell ibex_core.
+Moving label "_08905_" from metal2 to via2 in cell ibex_core.
+Moving label "_08909_" from metal2 to via2 in cell ibex_core.
+Moving label "_08911_" from metal2 to via2 in cell ibex_core.
+Moving label "_08917_" from metal1 to via1 in cell ibex_core.
+Moving label "_08946_" from metal1 to via1 in cell ibex_core.
+Moving label "_08948_" from metal2 to via2 in cell ibex_core.
+Moving label "_08997_" from metal4 to via4 in cell ibex_core.
+Moving label "_09066_" from metal2 to via2 in cell ibex_core.
+Moving label "_09100_" from metal2 to via2 in cell ibex_core.
+Moving label "_09110_" from metal2 to via2 in cell ibex_core.
+Moving label "_09131_" from metal1 to viali in cell ibex_core.
+Moving label "_09177_" from metal3 to via3 in cell ibex_core.
+Moving label "_09237_" from metal3 to via3 in cell ibex_core.
+Moving label "_09246_" from metal2 to via2 in cell ibex_core.
+Moving label "_09254_" from metal2 to via2 in cell ibex_core.
+Moving label "_09265_" from metal1 to viali in cell ibex_core.
+Moving label "_09281_" from metal2 to via2 in cell ibex_core.
+Moving label "_09301_" from metal2 to via2 in cell ibex_core.
+Moving label "_09302_" from metal2 to via2 in cell ibex_core.
+Moving label "_09314_" from metal1 to via1 in cell ibex_core.
+Moving label "_09342_" from metal2 to via2 in cell ibex_core.
+Moving label "_09353_" from metal1 to via1 in cell ibex_core.
+Moving label "_09355_" from metal2 to via2 in cell ibex_core.
+Moving label "_09397_" from metal3 to via3 in cell ibex_core.
+Moving label "_09410_" from metal2 to via2 in cell ibex_core.
+Moving label "_09466_" from metal3 to via3 in cell ibex_core.
+Moving label "_09471_" from metal1 to via1 in cell ibex_core.
+Moving label "_09486_" from metal2 to via2 in cell ibex_core.
+Moving label "_09488_" from metal3 to via3 in cell ibex_core.
+Moving label "_09512_" from metal2 to via1 in cell ibex_core.
+Moving label "_09525_" from metal2 to via2 in cell ibex_core.
+Moving label "_09526_" from metal1 to viali in cell ibex_core.
+Moving label "_09537_" from metal2 to via2 in cell ibex_core.
+Moving label "_09620_" from metal1 to via1 in cell ibex_core.
+Moving label "_09627_" from metal2 to via2 in cell ibex_core.
+Moving label "_09663_" from metal1 to via1 in cell ibex_core.
+Moving label "_09679_" from metal3 to via3 in cell ibex_core.
+Moving label "_09699_" from metal1 to via1 in cell ibex_core.
+Moving label "_09741_" from metal1 to via1 in cell ibex_core.
+Moving label "_09742_" from metal2 to via2 in cell ibex_core.
+Moving label "_09752_" from metal1 to via1 in cell ibex_core.
+Moving label "_09773_" from metal3 to via3 in cell ibex_core.
+Moving label "_09814_" from metal2 to via2 in cell ibex_core.
+Moving label "_09825_" from metal3 to via3 in cell ibex_core.
+Moving label "_09913_" from metal2 to via2 in cell ibex_core.
+Moving label "_09917_" from metal3 to via3 in cell ibex_core.
+Moving label "_09921_" from metal2 to via2 in cell ibex_core.
+Moving label "_09974_" from metal3 to via3 in cell ibex_core.
+Moving label "_09981_" from metal1 to viali in cell ibex_core.
+Moving label "_09988_" from metal1 to viali in cell ibex_core.
+Moving label "_10059_" from metal2 to via2 in cell ibex_core.
+Moving label "_10077_" from metal2 to via2 in cell ibex_core.
+Moving label "_10080_" from metal1 to viali in cell ibex_core.
+Moving label "_10086_" from metal2 to via2 in cell ibex_core.
+Moving label "_10096_" from metal1 to via1 in cell ibex_core.
+Moving label "_10132_" from metal1 to via1 in cell ibex_core.
+Moving label "_10156_" from metal1 to via1 in cell ibex_core.
+Moving label "_10170_" from metal1 to viali in cell ibex_core.
+Moving label "_10234_" from metal2 to via2 in cell ibex_core.
+Moving label "_10264_" from metal1 to viali in cell ibex_core.
+Moving label "_10290_" from metal2 to via2 in cell ibex_core.
+Moving label "_10407_" from metal1 to via1 in cell ibex_core.
+Moving label "_10442_" from metal2 to via2 in cell ibex_core.
+Moving label "_10477_" from metal1 to via1 in cell ibex_core.
+Moving label "_10478_" from metal2 to via2 in cell ibex_core.
+Moving label "_10493_" from metal1 to via1 in cell ibex_core.
+Moving label "_10529_" from metal1 to viali in cell ibex_core.
+Moving label "_10571_" from metal2 to via2 in cell ibex_core.
+Moving label "_10575_" from metal2 to via2 in cell ibex_core.
+Moving label "_10588_" from metal3 to via3 in cell ibex_core.
+Moving label "_10618_" from metal2 to via2 in cell ibex_core.
+Moving label "_10622_" from metal2 to via2 in cell ibex_core.
+Moving label "_10623_" from metal3 to via3 in cell ibex_core.
+Moving label "_10624_" from metal1 to viali in cell ibex_core.
+Moving label "_10654_" from metal2 to via2 in cell ibex_core.
+Moving label "_10677_" from metal2 to via2 in cell ibex_core.
+Moving label "_10698_" from metal2 to via2 in cell ibex_core.
+Moving label "_10702_" from metal2 to via2 in cell ibex_core.
+Moving label "_10713_" from metal2 to via2 in cell ibex_core.
+Moving label "_10737_" from metal2 to via2 in cell ibex_core.
+Moving label "_10754_" from metal2 to via2 in cell ibex_core.
+Moving label "_10761_" from metal2 to via2 in cell ibex_core.
+Moving label "_10776_" from metal2 to via1 in cell ibex_core.
+Moving label "_10793_" from metal2 to via2 in cell ibex_core.
+Moving label "_10816_" from metal2 to via2 in cell ibex_core.
+Moving label "_10838_" from metal2 to via2 in cell ibex_core.
+Moving label "_10870_" from metal2 to via2 in cell ibex_core.
+Moving label "_10877_" from metal2 to via2 in cell ibex_core.
+Moving label "_10882_" from metal2 to via2 in cell ibex_core.
+Moving label "_10891_" from metal2 to via2 in cell ibex_core.
+Moving label "_10915_" from metal2 to via2 in cell ibex_core.
+Moving label "_10981_" from metal2 to via2 in cell ibex_core.
+Moving label "_10989_" from metal2 to via2 in cell ibex_core.
+Moving label "_10999_" from metal2 to via2 in cell ibex_core.
+Moving label "_11057_" from metal2 to via2 in cell ibex_core.
+Moving label "_11064_" from metal2 to via2 in cell ibex_core.
+Moving label "_11067_" from metal2 to via2 in cell ibex_core.
+Moving label "_11075_" from metal2 to via2 in cell ibex_core.
+Moving label "_11107_" from metal2 to via2 in cell ibex_core.
+Moving label "_11118_" from metal4 to via4 in cell ibex_core.
+Moving label "_11129_" from metal2 to via2 in cell ibex_core.
+Moving label "_11149_" from metal2 to via2 in cell ibex_core.
+Moving label "_11158_" from metal3 to via3 in cell ibex_core.
+Moving label "_11166_" from metal2 to via1 in cell ibex_core.
+Moving label "_11215_" from metal1 to via1 in cell ibex_core.
+Moving label "_11240_" from metal2 to via2 in cell ibex_core.
+Moving label "_11286_" from metal2 to via2 in cell ibex_core.
+Moving label "_11300_" from metal2 to via1 in cell ibex_core.
+Moving label "_11344_" from metal1 to via1 in cell ibex_core.
+Moving label "_11361_" from metal1 to via1 in cell ibex_core.
+Moving label "_11368_" from metal1 to viali in cell ibex_core.
+Moving label "_11437_" from metal1 to via1 in cell ibex_core.
+Moving label "_11471_" from metal2 to via2 in cell ibex_core.
+Moving label "_11503_" from metal1 to via1 in cell ibex_core.
+Moving label "_11510_" from metal1 to via1 in cell ibex_core.
+Moving label "_11564_" from metal1 to via1 in cell ibex_core.
+Moving label "_11621_" from metal2 to via1 in cell ibex_core.
+Moving label "_11662_" from metal1 to via1 in cell ibex_core.
+Moving label "_11699_" from metal1 to viali in cell ibex_core.
+Moving label "_11719_" from metal2 to via2 in cell ibex_core.
+Moving label "_11730_" from metal2 to via2 in cell ibex_core.
+Moving label "_11782_" from metal1 to viali in cell ibex_core.
+Moving label "_11853_" from metal1 to viali in cell ibex_core.
+Moving label "_11855_" from metal1 to viali in cell ibex_core.
+Moving label "_11878_" from metal1 to viali in cell ibex_core.
+Moving label "_11887_" from metal2 to via2 in cell ibex_core.
+Moving label "_11891_" from metal1 to via1 in cell ibex_core.
+Moving label "_11907_" from metal1 to via1 in cell ibex_core.
+Moving label "_11916_" from metal1 to viali in cell ibex_core.
+Moving label "_12104_" from metal1 to viali in cell ibex_core.
+Moving label "_12193_" from metal1 to via1 in cell ibex_core.
+Moving label "_12194_" from metal3 to via3 in cell ibex_core.
+Moving label "_12199_" from metal1 to viali in cell ibex_core.
+Moving label "_12209_" from metal3 to via3 in cell ibex_core.
+Moving label "_12244_" from metal1 to viali in cell ibex_core.
+Moving label "_12273_" from metal1 to viali in cell ibex_core.
+Moving label "_12278_" from metal1 to viali in cell ibex_core.
+Moving label "_12282_" from metal2 to via2 in cell ibex_core.
+Moving label "_12341_" from metal3 to via3 in cell ibex_core.
+Moving label "_12411_" from metal1 to via1 in cell ibex_core.
+Moving label "_12425_" from metal2 to via2 in cell ibex_core.
+Moving label "_12436_" from metal2 to via2 in cell ibex_core.
+Moving label "_12445_" from metal2 to via2 in cell ibex_core.
+Moving label "_12476_" from metal3 to via3 in cell ibex_core.
+Moving label "_12602_" from metal2 to via2 in cell ibex_core.
+Moving label "_12605_" from metal2 to via2 in cell ibex_core.
+Moving label "_12619_" from metal2 to via2 in cell ibex_core.
+Moving label "_12648_" from metal2 to via2 in cell ibex_core.
+Moving label "_12651_" from metal1 to via1 in cell ibex_core.
+Moving label "_12682_" from metal1 to via1 in cell ibex_core.
+Moving label "_12687_" from metal2 to via1 in cell ibex_core.
+Moving label "_12692_" from metal2 to via2 in cell ibex_core.
+Moving label "_12695_" from metal1 to viali in cell ibex_core.
+Moving label "_12737_" from metal2 to via2 in cell ibex_core.
+Moving label "_12785_" from metal1 to via1 in cell ibex_core.
+Moving label "_12822_" from metal2 to via2 in cell ibex_core.
+Moving label "_12866_" from metal1 to via1 in cell ibex_core.
+Moving label "alu_adder_result_ex\[12\]" from metal2 to via2 in cell ibex_core.
+Moving label "alu_adder_result_ex\[19\]" from metal2 to via2 in cell ibex_core.
+Moving label "clknet_0_clk" from metal3 to via3 in cell ibex_core.
+Moving label "clknet_3_1_0_clk" from metal2 to via2 in cell ibex_core.
+Moving label "clknet_3_6_0_clk" from metal2 to via2 in cell ibex_core.
+Moving label "clknet_leaf_41_clk_i" from metal1 to viali in cell ibex_core.
+Moving label "cs_registers_i.csr_depc_o\[6\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.csr_mepc_o\[0\]" from metal4 to via4 in cell ibex_core.
+Moving label "cs_registers_i.csr_mepc_o\[29\]" from metal2 to via1 in cell ibex_core.
+Moving label "cs_registers_i.csr_mepc_o\[5\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.csr_mtvec_o\[12\]" from metal2 to via1 in cell ibex_core.
+Moving label "cs_registers_i.csr_mtvec_o\[17\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.dscratch0_q\[4\]" from metal1 to viali in cell ibex_core.
+Moving label "cs_registers_i.dscratch1_q\[8\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.mcause_q\[2\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mcause_q\[3\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.mcycle_counter_i.counter_val_o\[14\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.mhpmcounter\[1881\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mhpmcounter\[1896\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mhpmcounter\[1898\]" from metal1 to viali in cell ibex_core.
+Moving label "cs_registers_i.mhpmcounter\[1900\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.mie_q\[0\]" from metal1 to viali in cell ibex_core.
+Moving label "cs_registers_i.mscratch_q\[11\]" from metal1 to viali in cell ibex_core.
+Moving label "cs_registers_i.mscratch_q\[14\]" from metal2 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mscratch_q\[3\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mstack_epc_q\[0\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mstack_epc_q\[27\]" from metal2 to via1 in cell ibex_core.
+Moving label "cs_registers_i.mtval_q\[14\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.pc_id_i\[1\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.pc_id_i\[20\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.pc_id_i\[27\]" from metal2 to via2 in cell ibex_core.
+Moving label "cs_registers_i.pc_id_i\[30\]" from metal1 to via1 in cell ibex_core.
+Moving label "cs_registers_i.pc_if_i\[14\]" from metal1 to via1 in cell ibex_core.
+Moving label "data_addr_o[12]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[15]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[16]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[19]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[20]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[25]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[27]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[28]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[31]" from metal2 to via2 in cell ibex_core.
+Moving label "data_addr_o[9]" from metal2 to via1 in cell ibex_core.
+Moving label "data_rdata_i[0]" from metal2 to via2 in cell ibex_core.
+Moving label "data_rdata_i[20]" from metal2 to via2 in cell ibex_core.
+Moving label "data_rdata_i[21]" from metal2 to via2 in cell ibex_core.
+Moving label "data_rdata_i[30]" from metal2 to via2 in cell ibex_core.
+Moving label "data_rdata_i[3]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[10]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[12]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[15]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[17]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[18]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[20]" from metal2 to via2 in cell ibex_core.
+Moving label "data_wdata_o[28]" from metal2 to via2 in cell ibex_core.
+Moving label "ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q\[12\]" from metal1 to via1 in cell ibex_core.
+Moving label "ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q\[13\]" from metal2 to via1 in cell ibex_core.
+Moving label "ex_block_i.gen_multdiv_fast.multdiv_i.op_numerator_q\[1\]" from metal1 to via1 in cell ibex_core.
+Moving label "ex_block_i.gen_multdiv_fast.multdiv_i.op_quotient_q\[10\]" from metal1 to via1 in cell ibex_core.
+Moving label "fetch_enable_q" from metal2 to via2 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[1004\]" from metal2 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[199\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[211\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[218\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[220\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[265\]" from metal2 to via2 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[324\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[338\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[345\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[362\]" from metal1 to viali in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[385\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[397\]" from metal2 to via2 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[403\]" from metal2 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[451\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[454\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[466\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[490\]" from metal2 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[499\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[571\]" from metal2 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[586\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[600\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[668\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[699\]" from metal1 to viali in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[710\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[713\]" from metal2 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[721\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[745\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[754\]" from metal1 to viali in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[785\]" from metal2 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[860\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[861\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[90\]" from metal2 to via2 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[962\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[977\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[980\]" from metal1 to via1 in cell ibex_core.
+Moving label "gen_regfile_ff.register_file_i.rf_reg\[99\]" from metal2 to via1 in cell ibex_core.
+Moving label "id_stage_i.controller_i.instr_compressed_i\[11\]" from metal1 to via1 in cell ibex_core.
+Moving label "id_stage_i.controller_i.instr_compressed_i\[12\]" from metal2 to via2 in cell ibex_core.
+Moving label "id_stage_i.controller_i.instr_compressed_i\[13\]" from metal2 to via2 in cell ibex_core.
+Moving label "id_stage_i.controller_i.instr_compressed_i\[14\]" from metal2 to via2 in cell ibex_core.
+Moving label "id_stage_i.controller_i.instr_compressed_i\[4\]" from metal1 to via1 in cell ibex_core.
+Moving label "id_stage_i.controller_i.instr_i\[3\]" from metal2 to via2 in cell ibex_core.
+Moving label "id_stage_i.controller_i.lsu_addr_last_i\[27\]" from metal1 to viali in cell ibex_core.
+Moving label "if_stage_i.compressed_decoder_i.instr_o\[11\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.compressed_decoder_i.instr_o\[15\]" from metal2 to via2 in cell ibex_core.
+Moving label "if_stage_i.compressed_decoder_i.instr_o\[21\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.compressed_decoder_i.instr_o\[24\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.compressed_decoder_i.instr_o\[29\]" from metal2 to via2 in cell ibex_core.
+Moving label "if_stage_i.compressed_decoder_i.instr_o\[30\]" from metal2 to via2 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fetch_addr_d\[9\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fetch_addr_q\[26\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fetch_addr_q\[5\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.entry_en\[1\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.entry_en\[2\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[11\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[12\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[14\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[1\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[25\]" from metal1 to viali in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[30\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[4\]" from metal1 to viali in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_d\[8\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[12\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[14\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[15\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[25\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[31\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[38\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[40\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[44\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[46\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[4\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[50\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[52\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[57\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[61\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[7\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_d\[9\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[10\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[21\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[2\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[3\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[52\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[74\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[75\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[77\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q\[87\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.stored_addr_en" from metal2 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.stored_addr_q\[10\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.stored_addr_q\[21\]" from metal1 to via1 in cell ibex_core.
+Moving label "if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.stored_addr_q\[24\]" from metal1 to via1 in cell ibex_core.
+Moving label "instr_rdata_i[19]" from metal2 to via2 in cell ibex_core.
+Moving label "load_store_unit_i.handle_misaligned_q" from metal2 to via2 in cell ibex_core.
+Moving label "load_store_unit_i.rdata_q\[10\]" from metal1 to via1 in cell ibex_core.
+Moving label "load_store_unit_i.rdata_q\[16\]" from metal1 to via1 in cell ibex_core.
+Moving label "load_store_unit_i.rdata_q\[22\]" from metal1 to via1 in cell ibex_core.
+Moving label "net1031" from metal2 to via1 in cell ibex_core.
+Moving label "net110" from metal1 to via1 in cell ibex_core.
+Moving label "net111" from metal1 to via1 in cell ibex_core.
+Moving label "net1132" from metal2 to via2 in cell ibex_core.
+Moving label "net114" from metal1 to via1 in cell ibex_core.
+Moving label "net1169" from metal2 to via2 in cell ibex_core.
+Moving label "net119" from metal1 to via1 in cell ibex_core.
+Moving label "net129" from metal2 to via1 in cell ibex_core.
+Moving label "net131" from metal1 to via1 in cell ibex_core.
+Moving label "net144" from metal2 to via2 in cell ibex_core.
+Moving label "net147" from metal1 to via1 in cell ibex_core.
+Moving label "net1496" from metal2 to via2 in cell ibex_core.
+Moving label "net150" from metal1 to viali in cell ibex_core.
+Moving label "net1505" from metal2 to via2 in cell ibex_core.
+Moving label "net1517" from metal3 to via3 in cell ibex_core.
+Moving label "net1531" from metal2 to via2 in cell ibex_core.
+Moving label "net1560" from metal2 to via2 in cell ibex_core.
+Moving label "net1561" from metal2 to via2 in cell ibex_core.
+Moving label "net1564" from metal2 to via2 in cell ibex_core.
+Moving label "net1580" from metal2 to via2 in cell ibex_core.
+Moving label "net1605" from metal2 to via2 in cell ibex_core.
+Moving label "net1610" from metal2 to via2 in cell ibex_core.
+Moving label "net1617" from metal2 to via2 in cell ibex_core.
+Moving label "net1618" from metal2 to via2 in cell ibex_core.
+Moving label "net1620" from metal2 to via2 in cell ibex_core.
+Moving label "net1627" from metal2 to via2 in cell ibex_core.
+Moving label "net1639" from metal2 to via2 in cell ibex_core.
+Moving label "net1640" from metal2 to via2 in cell ibex_core.
+Moving label "net1641" from metal2 to via2 in cell ibex_core.
+Moving label "net185" from metal1 to via1 in cell ibex_core.
+Moving label "net195" from metal2 to via2 in cell ibex_core.
+Moving label "net242" from metal2 to via2 in cell ibex_core.
+Moving label "net250" from metal1 to via1 in cell ibex_core.
+Moving label "net252" from metal1 to via1 in cell ibex_core.
+Moving label "net253" from metal1 to via1 in cell ibex_core.
+Moving label "net256" from metal1 to via1 in cell ibex_core.
+Moving label "net258" from metal1 to via1 in cell ibex_core.
+Moving label "net262" from metal1 to via1 in cell ibex_core.
+Moving label "net265" from metal3 to via2 in cell ibex_core.
+Moving label "net267" from metal3 to via3 in cell ibex_core.
+Moving label "net270" from metal2 to via2 in cell ibex_core.
+Moving label "net279" from metal2 to via2 in cell ibex_core.
+Moving label "net281" from metal3 to via3 in cell ibex_core.
+Moving label "net295" from metal2 to via2 in cell ibex_core.
+Moving label "net299" from metal2 to via2 in cell ibex_core.
+Moving label "net308" from metal2 to via2 in cell ibex_core.
+Moving label "net335" from metal2 to via2 in cell ibex_core.
+Moving label "net352" from metal3 to via3 in cell ibex_core.
+Moving label "net366" from metal2 to via2 in cell ibex_core.
+Moving label "net367" from metal2 to via2 in cell ibex_core.
+Moving label "net378" from metal1 to via1 in cell ibex_core.
+Moving label "net391" from metal1 to via1 in cell ibex_core.
+Moving label "net393" from metal2 to via1 in cell ibex_core.
+Moving label "net41" from metal2 to via2 in cell ibex_core.
+Moving label "net43" from metal1 to via1 in cell ibex_core.
+Moving label "net46" from metal2 to via2 in cell ibex_core.
+Moving label "net493" from metal2 to via2 in cell ibex_core.
+Moving label "net524" from metal2 to via2 in cell ibex_core.
+Moving label "net586" from metal2 to via2 in cell ibex_core.
+Moving label "net601" from metal2 to via1 in cell ibex_core.
+Moving label "net616" from metal2 to via2 in cell ibex_core.
+Moving label "net620" from metal2 to via2 in cell ibex_core.
+Moving label "net665" from metal2 to via2 in cell ibex_core.
+Moving label "net675" from metal1 to via1 in cell ibex_core.
+Moving label "net69" from metal2 to via2 in cell ibex_core.
+Moving label "net8" from metal1 to via1 in cell ibex_core.
+Moving label "net813" from metal2 to via2 in cell ibex_core.
+Moving label "net82" from metal2 to via2 in cell ibex_core.
+Moving label "net83" from metal3 to via3 in cell ibex_core.
+Moving label "net84" from metal3 to via3 in cell ibex_core.
+Moving label "net85" from metal3 to via3 in cell ibex_core.
+Moving label "net86" from metal3 to via3 in cell ibex_core.
+Moving label "net94" from metal1 to via1 in cell ibex_core.
+[INFO] Ignoring 'VPWR VGND'
+[INFO] Writing abstract LEF…
+[INFO] Not specifiying -pinonly (nets connected to pins on the same layer are declared as part of the pin)…
+Generating LEF output /foss/designs/ibex/pnr/runs/RUN_2026-02-06_04-48-35/54-magic-writelef/ibex_core.lef for cell ibex_core:
+Diagnostic:  Write LEF header for cell ibex_core
+Diagnostic:  Writing LEF output for cell ibex_core
+Diagnostic:  Scale value is 0.005000
+[INFO] LEF Write Complete.

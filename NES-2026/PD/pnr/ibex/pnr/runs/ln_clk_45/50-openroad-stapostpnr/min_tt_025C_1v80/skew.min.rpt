@@ -1,0 +1,14 @@
+
+===========================================================================
+Clock Skew (Hold)
+============================================================================
+======================= min_tt_025C_1v80 Corner ===================================
+
+Clock core_clk
+0.614116 source latency gen_regfile_ff.register_file_i.rf_reg[946]$_DFFE_PN0P_/CLK ^
+-2.216291 target latency cs_registers_i.u_mscratch_csr.rd_data_o[18]$_DFFE_PN0P_/CLK ^
+-0.200000 clock uncertainty
+0.000000 CRPR
+--------------
+-1.802175 hold skew
+

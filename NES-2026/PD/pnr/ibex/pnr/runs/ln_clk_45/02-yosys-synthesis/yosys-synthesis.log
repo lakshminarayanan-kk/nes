@@ -1,0 +1,653 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.60 (git sha1 5bafeb77d, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)
+
+1. Executing Liberty frontend: /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/foss/designs/ibex/pnr/runs/RUN_2026-02-06_04-48-35/02-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: base/1_2_yosys.v
+Parsing SystemVerilog input from `base/1_2_yosys.v' to AST representation.
+verilog frontend filename base/1_2_yosys.v
+Storing AST representation for module `$abstract\ibex_core'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\ibex_core'.
+Generating RTLIL representation for module `\ibex_core'.
+
+4.1. Analyzing design hierarchy..
+Top module:  \ibex_core
+
+4.2. Analyzing design hierarchy..
+Top module:  \ibex_core
+Removing unused module `$abstract\ibex_core'.
+Removed 1 unused modules.
+Renaming module ibex_core to ibex_core.
+
+5. Generating Graphviz representation of design.
+Writing dot description to `/foss/designs/ibex/pnr/runs/RUN_2026-02-06_04-48-35/02-yosys-synthesis/hierarchy.dot'.
+Dumping module ibex_core to page 1.
+
+6. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+7. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+8. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+9. Executing PROC_INIT pass (extract init attributes).
+
+10. Executing PROC_ARST pass (detect async resets in processes).
+
+11. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+12. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+13. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+14. Executing PROC_DFF pass (convert process syncs to FFs).
+
+15. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+16. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+17. Executing CHECK pass (checking for obvious problems).
+Checking module ibex_core...
+Found and reported 0 problems.
+
+18. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_core.
+
+19. Executing FLATTEN pass (flatten design).
+
+20. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_core..
+
+22. Executing CHECK pass (checking for obvious problems).
+Checking module ibex_core...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.60 (git sha1 5bafeb77d, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+   "invocation": "stat -json -liberty /foss/designs/ibex/pnr/runs/RUN_2026-02-06_04-48-35/tmp/d536ea205c1543e1ab44d859a2f110c0.lib ",
+   "modules": {
+      "\\ibex_core": {
+         "num_wires":         15081,
+         "num_wire_bits":     15315,
+         "num_pub_wires":     15081,
+         "num_pub_wire_bits": 15315,
+         "num_ports":         30,
+         "num_port_bits":     264,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         15157,
+         "num_submodules":       0,
+         "area":              18539.030400,
+         "sequential_area":    236.476800,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_1": 3,
+            "sky130_fd_sc_hd__a2111oi_0": 5,
+            "sky130_fd_sc_hd__a2111oi_1": 2,
+            "sky130_fd_sc_hd__a2111oi_2": 2,
+            "sky130_fd_sc_hd__a211o_1": 19,
+            "sky130_fd_sc_hd__a211oi_1": 144,
+            "sky130_fd_sc_hd__a211oi_2": 4,
+            "sky130_fd_sc_hd__a21bo_2": 4,
+            "sky130_fd_sc_hd__a21boi_0": 31,
+            "sky130_fd_sc_hd__a21boi_1": 4,
+            "sky130_fd_sc_hd__a21o_1": 73,
+            "sky130_fd_sc_hd__a21oi_1": 938,
+            "sky130_fd_sc_hd__a21oi_2": 4,
+            "sky130_fd_sc_hd__a221o_1": 44,
+            "sky130_fd_sc_hd__a221oi_1": 199,
+            "sky130_fd_sc_hd__a221oi_2": 3,
+            "sky130_fd_sc_hd__a221oi_4": 1,
+            "sky130_fd_sc_hd__a222oi_1": 103,
+            "sky130_fd_sc_hd__a22o_1": 73,
+            "sky130_fd_sc_hd__a22oi_1": 329,
+            "sky130_fd_sc_hd__a22oi_2": 2,
+            "sky130_fd_sc_hd__a2bb2oi_1": 7,
+            "sky130_fd_sc_hd__a2bb2oi_2": 1,
+            "sky130_fd_sc_hd__a311o_1": 1,
+            "sky130_fd_sc_hd__a311oi_1": 14,
+            "sky130_fd_sc_hd__a31o_1": 1,
+            "sky130_fd_sc_hd__a31o_2": 11,
+            "sky130_fd_sc_hd__a31oi_1": 109,
+            "sky130_fd_sc_hd__a31oi_2": 4,
+            "sky130_fd_sc_hd__a31oi_4": 2,
+            "sky130_fd_sc_hd__a32o_1": 6,
+            "sky130_fd_sc_hd__a32oi_1": 16,
+            "sky130_fd_sc_hd__a41o_1": 2,
+            "sky130_fd_sc_hd__a41oi_1": 2,
+            "sky130_fd_sc_hd__and2_0": 5,
+            "sky130_fd_sc_hd__and2_1": 97,
+            "sky130_fd_sc_hd__and2_4": 1,
+            "sky130_fd_sc_hd__and2b_1": 1,
+            "sky130_fd_sc_hd__and3_1": 88,
+            "sky130_fd_sc_hd__and3b_1": 9,
+            "sky130_fd_sc_hd__and4_1": 12,
+            "sky130_fd_sc_hd__and4b_1": 3,
+            "sky130_fd_sc_hd__buf_1": 83,
+            "sky130_fd_sc_hd__buf_12": 10,
+            "sky130_fd_sc_hd__buf_2": 100,
+            "sky130_fd_sc_hd__buf_4": 80,
+            "sky130_fd_sc_hd__buf_6": 45,
+            "sky130_fd_sc_hd__buf_8": 7,
+            "sky130_fd_sc_hd__clkbuf_1": 941,
+            "sky130_fd_sc_hd__clkbuf_2": 3,
+            "sky130_fd_sc_hd__clkinv_1": 9,
+            "sky130_fd_sc_hd__conb_1": 1,
+            "sky130_fd_sc_hd__dfrtp_1": 1655,
+            "sky130_fd_sc_hd__dfstp_2": 9,
+            "sky130_fd_sc_hd__dlxtn_1": 1,
+            "sky130_fd_sc_hd__edfxtp_1": 273,
+            "sky130_fd_sc_hd__inv_1": 195,
+            "sky130_fd_sc_hd__inv_2": 4,
+            "sky130_fd_sc_hd__maj3_1": 225,
+            "sky130_fd_sc_hd__maj3_2": 12,
+            "sky130_fd_sc_hd__mux2_1": 13,
+            "sky130_fd_sc_hd__mux2_2": 459,
+            "sky130_fd_sc_hd__mux2_4": 3,
+            "sky130_fd_sc_hd__mux2i_1": 508,
+            "sky130_fd_sc_hd__mux2i_2": 3,
+            "sky130_fd_sc_hd__mux2i_4": 1,
+            "sky130_fd_sc_hd__mux4_1": 1,
+            "sky130_fd_sc_hd__mux4_2": 379,
+            "sky130_fd_sc_hd__nand2_1": 2370,
+            "sky130_fd_sc_hd__nand2_2": 3,
+            "sky130_fd_sc_hd__nand2b_1": 69,
+            "sky130_fd_sc_hd__nand3_1": 289,
+            "sky130_fd_sc_hd__nand3_2": 4,
+            "sky130_fd_sc_hd__nand3b_1": 18,
+            "sky130_fd_sc_hd__nand4_1": 82,
+            "sky130_fd_sc_hd__nand4b_1": 6,
+            "sky130_fd_sc_hd__nand4bb_1": 1,
+            "sky130_fd_sc_hd__nor2_1": 1165,
+            "sky130_fd_sc_hd__nor2_2": 8,
+            "sky130_fd_sc_hd__nor2_4": 4,
+            "sky130_fd_sc_hd__nor2b_1": 68,
+            "sky130_fd_sc_hd__nor3_1": 245,
+            "sky130_fd_sc_hd__nor3_2": 11,
+            "sky130_fd_sc_hd__nor3b_1": 23,
+            "sky130_fd_sc_hd__nor3b_2": 1,
+            "sky130_fd_sc_hd__nor4_1": 46,
+            "sky130_fd_sc_hd__nor4_2": 8,
+            "sky130_fd_sc_hd__nor4_4": 1,
+            "sky130_fd_sc_hd__nor4b_1": 5,
+            "sky130_fd_sc_hd__nor4bb_1": 3,
+            "sky130_fd_sc_hd__o2111a_1": 3,
+            "sky130_fd_sc_hd__o2111ai_1": 5,
+            "sky130_fd_sc_hd__o211a_1": 5,
+            "sky130_fd_sc_hd__o211ai_1": 85,
+            "sky130_fd_sc_hd__o211ai_2": 3,
+            "sky130_fd_sc_hd__o21a_1": 61,
+            "sky130_fd_sc_hd__o21a_2": 1,
+            "sky130_fd_sc_hd__o21ai_0": 1645,
+            "sky130_fd_sc_hd__o21ai_1": 87,
+            "sky130_fd_sc_hd__o21ai_2": 32,
+            "sky130_fd_sc_hd__o21ai_4": 1,
+            "sky130_fd_sc_hd__o21ba_2": 2,
+            "sky130_fd_sc_hd__o21bai_1": 12,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o221a_2": 12,
+            "sky130_fd_sc_hd__o221ai_1": 52,
+            "sky130_fd_sc_hd__o221ai_2": 1,
+            "sky130_fd_sc_hd__o22a_1": 13,
+            "sky130_fd_sc_hd__o22ai_1": 239,
+            "sky130_fd_sc_hd__o22ai_2": 1,
+            "sky130_fd_sc_hd__o2bb2ai_1": 8,
+            "sky130_fd_sc_hd__o311a_1": 3,
+            "sky130_fd_sc_hd__o311ai_0": 15,
+            "sky130_fd_sc_hd__o311ai_1": 4,
+            "sky130_fd_sc_hd__o311ai_2": 2,
+            "sky130_fd_sc_hd__o31a_1": 15,
+            "sky130_fd_sc_hd__o31ai_1": 60,
+            "sky130_fd_sc_hd__o31ai_2": 2,
+            "sky130_fd_sc_hd__o31ai_4": 1,
+            "sky130_fd_sc_hd__o32a_1": 3,
+            "sky130_fd_sc_hd__o32ai_1": 22,
+            "sky130_fd_sc_hd__o41a_1": 1,
+            "sky130_fd_sc_hd__o41ai_1": 8,
+            "sky130_fd_sc_hd__o41ai_4": 2,
+            "sky130_fd_sc_hd__or2_0": 2,
+            "sky130_fd_sc_hd__or2_1": 8,
+            "sky130_fd_sc_hd__or2_2": 39,
+            "sky130_fd_sc_hd__or3_1": 52,
+            "sky130_fd_sc_hd__or3b_1": 3,
+            "sky130_fd_sc_hd__or3b_2": 6,
+            "sky130_fd_sc_hd__or4_1": 18,
+            "sky130_fd_sc_hd__or4b_1": 1,
+            "sky130_fd_sc_hd__xnor2_1": 464,
+            "sky130_fd_sc_hd__xnor2_2": 17,
+            "sky130_fd_sc_hd__xnor3_1": 62,
+            "sky130_fd_sc_hd__xnor3_2": 1,
+            "sky130_fd_sc_hd__xor2_1": 220,
+            "sky130_fd_sc_hd__xor2_2": 1,
+            "sky130_fd_sc_hd__xor3_1": 27
+         }
+      }
+   },
+      "design": {
+         "num_wires":         15081,
+         "num_wire_bits":     15315,
+         "num_pub_wires":     15081,
+         "num_pub_wire_bits": 15315,
+         "num_ports":         30,
+         "num_port_bits":     264,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         15157,
+         "num_submodules":       0,
+         "area":              18539.030400,
+         "sequential_area":    236.476800,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_1": 3,
+            "sky130_fd_sc_hd__a2111oi_0": 5,
+            "sky130_fd_sc_hd__a2111oi_1": 2,
+            "sky130_fd_sc_hd__a2111oi_2": 2,
+            "sky130_fd_sc_hd__a211o_1": 19,
+            "sky130_fd_sc_hd__a211oi_1": 144,
+            "sky130_fd_sc_hd__a211oi_2": 4,
+            "sky130_fd_sc_hd__a21bo_2": 4,
+            "sky130_fd_sc_hd__a21boi_0": 31,
+            "sky130_fd_sc_hd__a21boi_1": 4,
+            "sky130_fd_sc_hd__a21o_1": 73,
+            "sky130_fd_sc_hd__a21oi_1": 938,
+            "sky130_fd_sc_hd__a21oi_2": 4,
+            "sky130_fd_sc_hd__a221o_1": 44,
+            "sky130_fd_sc_hd__a221oi_1": 199,
+            "sky130_fd_sc_hd__a221oi_2": 3,
+            "sky130_fd_sc_hd__a221oi_4": 1,
+            "sky130_fd_sc_hd__a222oi_1": 103,
+            "sky130_fd_sc_hd__a22o_1": 73,
+            "sky130_fd_sc_hd__a22oi_1": 329,
+            "sky130_fd_sc_hd__a22oi_2": 2,
+            "sky130_fd_sc_hd__a2bb2oi_1": 7,
+            "sky130_fd_sc_hd__a2bb2oi_2": 1,
+            "sky130_fd_sc_hd__a311o_1": 1,
+            "sky130_fd_sc_hd__a311oi_1": 14,
+            "sky130_fd_sc_hd__a31o_1": 1,
+            "sky130_fd_sc_hd__a31o_2": 11,
+            "sky130_fd_sc_hd__a31oi_1": 109,
+            "sky130_fd_sc_hd__a31oi_2": 4,
+            "sky130_fd_sc_hd__a31oi_4": 2,
+            "sky130_fd_sc_hd__a32o_1": 6,
+            "sky130_fd_sc_hd__a32oi_1": 16,
+            "sky130_fd_sc_hd__a41o_1": 2,
+            "sky130_fd_sc_hd__a41oi_1": 2,
+            "sky130_fd_sc_hd__and2_0": 5,
+            "sky130_fd_sc_hd__and2_1": 97,
+            "sky130_fd_sc_hd__and2_4": 1,
+            "sky130_fd_sc_hd__and2b_1": 1,
+            "sky130_fd_sc_hd__and3_1": 88,
+            "sky130_fd_sc_hd__and3b_1": 9,
+            "sky130_fd_sc_hd__and4_1": 12,
+            "sky130_fd_sc_hd__and4b_1": 3,
+            "sky130_fd_sc_hd__buf_1": 83,
+            "sky130_fd_sc_hd__buf_12": 10,
+            "sky130_fd_sc_hd__buf_2": 100,
+            "sky130_fd_sc_hd__buf_4": 80,
+            "sky130_fd_sc_hd__buf_6": 45,
+            "sky130_fd_sc_hd__buf_8": 7,
+            "sky130_fd_sc_hd__clkbuf_1": 941,
+            "sky130_fd_sc_hd__clkbuf_2": 3,
+            "sky130_fd_sc_hd__clkinv_1": 9,
+            "sky130_fd_sc_hd__conb_1": 1,
+            "sky130_fd_sc_hd__dfrtp_1": 1655,
+            "sky130_fd_sc_hd__dfstp_2": 9,
+            "sky130_fd_sc_hd__dlxtn_1": 1,
+            "sky130_fd_sc_hd__edfxtp_1": 273,
+            "sky130_fd_sc_hd__inv_1": 195,
+            "sky130_fd_sc_hd__inv_2": 4,
+            "sky130_fd_sc_hd__maj3_1": 225,
+            "sky130_fd_sc_hd__maj3_2": 12,
+            "sky130_fd_sc_hd__mux2_1": 13,
+            "sky130_fd_sc_hd__mux2_2": 459,
+            "sky130_fd_sc_hd__mux2_4": 3,
+            "sky130_fd_sc_hd__mux2i_1": 508,
+            "sky130_fd_sc_hd__mux2i_2": 3,
+            "sky130_fd_sc_hd__mux2i_4": 1,
+            "sky130_fd_sc_hd__mux4_1": 1,
+            "sky130_fd_sc_hd__mux4_2": 379,
+            "sky130_fd_sc_hd__nand2_1": 2370,
+            "sky130_fd_sc_hd__nand2_2": 3,
+            "sky130_fd_sc_hd__nand2b_1": 69,
+            "sky130_fd_sc_hd__nand3_1": 289,
+            "sky130_fd_sc_hd__nand3_2": 4,
+            "sky130_fd_sc_hd__nand3b_1": 18,
+            "sky130_fd_sc_hd__nand4_1": 82,
+            "sky130_fd_sc_hd__nand4b_1": 6,
+            "sky130_fd_sc_hd__nand4bb_1": 1,
+            "sky130_fd_sc_hd__nor2_1": 1165,
+            "sky130_fd_sc_hd__nor2_2": 8,
+            "sky130_fd_sc_hd__nor2_4": 4,
+            "sky130_fd_sc_hd__nor2b_1": 68,
+            "sky130_fd_sc_hd__nor3_1": 245,
+            "sky130_fd_sc_hd__nor3_2": 11,
+            "sky130_fd_sc_hd__nor3b_1": 23,
+            "sky130_fd_sc_hd__nor3b_2": 1,
+            "sky130_fd_sc_hd__nor4_1": 46,
+            "sky130_fd_sc_hd__nor4_2": 8,
+            "sky130_fd_sc_hd__nor4_4": 1,
+            "sky130_fd_sc_hd__nor4b_1": 5,
+            "sky130_fd_sc_hd__nor4bb_1": 3,
+            "sky130_fd_sc_hd__o2111a_1": 3,
+            "sky130_fd_sc_hd__o2111ai_1": 5,
+            "sky130_fd_sc_hd__o211a_1": 5,
+            "sky130_fd_sc_hd__o211ai_1": 85,
+            "sky130_fd_sc_hd__o211ai_2": 3,
+            "sky130_fd_sc_hd__o21a_1": 61,
+            "sky130_fd_sc_hd__o21a_2": 1,
+            "sky130_fd_sc_hd__o21ai_0": 1645,
+            "sky130_fd_sc_hd__o21ai_1": 87,
+            "sky130_fd_sc_hd__o21ai_2": 32,
+            "sky130_fd_sc_hd__o21ai_4": 1,
+            "sky130_fd_sc_hd__o21ba_2": 2,
+            "sky130_fd_sc_hd__o21bai_1": 12,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o221a_2": 12,
+            "sky130_fd_sc_hd__o221ai_1": 52,
+            "sky130_fd_sc_hd__o221ai_2": 1,
+            "sky130_fd_sc_hd__o22a_1": 13,
+            "sky130_fd_sc_hd__o22ai_1": 239,
+            "sky130_fd_sc_hd__o22ai_2": 1,
+            "sky130_fd_sc_hd__o2bb2ai_1": 8,
+            "sky130_fd_sc_hd__o311a_1": 3,
+            "sky130_fd_sc_hd__o311ai_0": 15,
+            "sky130_fd_sc_hd__o311ai_1": 4,
+            "sky130_fd_sc_hd__o311ai_2": 2,
+            "sky130_fd_sc_hd__o31a_1": 15,
+            "sky130_fd_sc_hd__o31ai_1": 60,
+            "sky130_fd_sc_hd__o31ai_2": 2,
+            "sky130_fd_sc_hd__o31ai_4": 1,
+            "sky130_fd_sc_hd__o32a_1": 3,
+            "sky130_fd_sc_hd__o32ai_1": 22,
+            "sky130_fd_sc_hd__o41a_1": 1,
+            "sky130_fd_sc_hd__o41ai_1": 8,
+            "sky130_fd_sc_hd__o41ai_4": 2,
+            "sky130_fd_sc_hd__or2_0": 2,
+            "sky130_fd_sc_hd__or2_1": 8,
+            "sky130_fd_sc_hd__or2_2": 39,
+            "sky130_fd_sc_hd__or3_1": 52,
+            "sky130_fd_sc_hd__or3b_1": 3,
+            "sky130_fd_sc_hd__or3b_2": 6,
+            "sky130_fd_sc_hd__or4_1": 18,
+            "sky130_fd_sc_hd__or4b_1": 1,
+            "sky130_fd_sc_hd__xnor2_1": 464,
+            "sky130_fd_sc_hd__xnor2_2": 17,
+            "sky130_fd_sc_hd__xnor3_1": 62,
+            "sky130_fd_sc_hd__xnor3_2": 1,
+            "sky130_fd_sc_hd__xor2_1": 220,
+            "sky130_fd_sc_hd__xor2_2": 1,
+            "sky130_fd_sc_hd__xor3_1": 27
+         }
+      }
+}
+
+23. Printing statistics.
+
+=== ibex_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    15081        - wires
+    15315        - wire bits
+    15081        - public wires
+    15315        - public wire bits
+       30        - ports
+      264        - port bits
+    15157 1.85E+04 cells
+        3        -   sky130_fd_sc_hd__a2111o_1
+        5        -   sky130_fd_sc_hd__a2111oi_0
+        2        -   sky130_fd_sc_hd__a2111oi_1
+        2   30.029   sky130_fd_sc_hd__a2111oi_2
+       19        -   sky130_fd_sc_hd__a211o_1
+      144        -   sky130_fd_sc_hd__a211oi_1
+        4   50.048   sky130_fd_sc_hd__a211oi_2
+        4   40.038   sky130_fd_sc_hd__a21bo_2
+       31        -   sky130_fd_sc_hd__a21boi_0
+        4        -   sky130_fd_sc_hd__a21boi_1
+       73        -   sky130_fd_sc_hd__a21o_1
+      938        -   sky130_fd_sc_hd__a21oi_1
+        4   35.034   sky130_fd_sc_hd__a21oi_2
+       44        -   sky130_fd_sc_hd__a221o_1
+      199        -   sky130_fd_sc_hd__a221oi_1
+        3   45.043   sky130_fd_sc_hd__a221oi_2
+        1   26.275   sky130_fd_sc_hd__a221oi_4
+      103        -   sky130_fd_sc_hd__a222oi_1
+       73        -   sky130_fd_sc_hd__a22o_1
+      329        -   sky130_fd_sc_hd__a22oi_1
+        2   25.024   sky130_fd_sc_hd__a22oi_2
+        7        -   sky130_fd_sc_hd__a2bb2oi_1
+        1   15.014   sky130_fd_sc_hd__a2bb2oi_2
+        1        -   sky130_fd_sc_hd__a311o_1
+       14        -   sky130_fd_sc_hd__a311oi_1
+        1        -   sky130_fd_sc_hd__a31o_1
+       11   96.342   sky130_fd_sc_hd__a31o_2
+      109        -   sky130_fd_sc_hd__a31oi_1
+        4   50.048   sky130_fd_sc_hd__a31oi_2
+        2   42.541   sky130_fd_sc_hd__a31oi_4
+        6        -   sky130_fd_sc_hd__a32o_1
+       16        -   sky130_fd_sc_hd__a32oi_1
+        2        -   sky130_fd_sc_hd__a41o_1
+        2        -   sky130_fd_sc_hd__a41oi_1
+        5        -   sky130_fd_sc_hd__and2_0
+       97        -   sky130_fd_sc_hd__and2_1
+        1    8.758   sky130_fd_sc_hd__and2_4
+        1        -   sky130_fd_sc_hd__and2b_1
+       88        -   sky130_fd_sc_hd__and3_1
+        9        -   sky130_fd_sc_hd__and3b_1
+       12        -   sky130_fd_sc_hd__and4_1
+        3        -   sky130_fd_sc_hd__and4b_1
+       83  311.549   sky130_fd_sc_hd__buf_1
+       10  200.192   sky130_fd_sc_hd__buf_12
+      100   500.48   sky130_fd_sc_hd__buf_2
+       80  600.576   sky130_fd_sc_hd__buf_4
+       45  506.736   sky130_fd_sc_hd__buf_6
+        7  105.101   sky130_fd_sc_hd__buf_8
+      941        -   sky130_fd_sc_hd__clkbuf_1
+        3        -   sky130_fd_sc_hd__clkbuf_2
+        9        -   sky130_fd_sc_hd__clkinv_1
+        1    3.754   sky130_fd_sc_hd__conb_1
+     1655        -   sky130_fd_sc_hd__dfrtp_1
+        9  236.477   sky130_fd_sc_hd__dfstp_2
+        1   15.014   sky130_fd_sc_hd__dlxtn_1
+      273        -   sky130_fd_sc_hd__edfxtp_1
+      195        -   sky130_fd_sc_hd__inv_1
+        4   15.014   sky130_fd_sc_hd__inv_2
+      225        -   sky130_fd_sc_hd__maj3_1
+       12        -   sky130_fd_sc_hd__maj3_2
+       13   146.39   sky130_fd_sc_hd__mux2_1
+      459 5.17E+03   sky130_fd_sc_hd__mux2_2
+        3   45.043   sky130_fd_sc_hd__mux2_4
+      508        -   sky130_fd_sc_hd__mux2i_1
+        3        -   sky130_fd_sc_hd__mux2i_2
+        1        -   sky130_fd_sc_hd__mux2i_4
+        1   26.275   sky130_fd_sc_hd__mux4_1
+      379 8.54E+03   sky130_fd_sc_hd__mux4_2
+     2370        -   sky130_fd_sc_hd__nand2_1
+        3   18.768   sky130_fd_sc_hd__nand2_2
+       69        -   sky130_fd_sc_hd__nand2b_1
+      289        -   sky130_fd_sc_hd__nand3_1
+        4   40.038   sky130_fd_sc_hd__nand3_2
+       18        -   sky130_fd_sc_hd__nand3b_1
+       82        -   sky130_fd_sc_hd__nand4_1
+        6        -   sky130_fd_sc_hd__nand4b_1
+        1        -   sky130_fd_sc_hd__nand4bb_1
+     1165        -   sky130_fd_sc_hd__nor2_1
+        8   50.048   sky130_fd_sc_hd__nor2_2
+        4   45.043   sky130_fd_sc_hd__nor2_4
+       68        -   sky130_fd_sc_hd__nor2b_1
+      245        -   sky130_fd_sc_hd__nor3_1
+       11  110.106   sky130_fd_sc_hd__nor3_2
+       23        -   sky130_fd_sc_hd__nor3b_1
+        1   12.512   sky130_fd_sc_hd__nor3b_2
+       46        -   sky130_fd_sc_hd__nor4_1
+        8  100.096   sky130_fd_sc_hd__nor4_2
+        1    21.27   sky130_fd_sc_hd__nor4_4
+        5        -   sky130_fd_sc_hd__nor4b_1
+        3        -   sky130_fd_sc_hd__nor4bb_1
+        3        -   sky130_fd_sc_hd__o2111a_1
+        5        -   sky130_fd_sc_hd__o2111ai_1
+        5        -   sky130_fd_sc_hd__o211a_1
+       85        -   sky130_fd_sc_hd__o211ai_1
+        3   37.536   sky130_fd_sc_hd__o211ai_2
+       61        -   sky130_fd_sc_hd__o21a_1
+        1    8.758   sky130_fd_sc_hd__o21a_2
+     1645        -   sky130_fd_sc_hd__o21ai_0
+       87        -   sky130_fd_sc_hd__o21ai_1
+       32  280.269   sky130_fd_sc_hd__o21ai_2
+        1   16.266   sky130_fd_sc_hd__o21ai_4
+        2   20.019   sky130_fd_sc_hd__o21ba_2
+       12        -   sky130_fd_sc_hd__o21bai_1
+        1   11.261   sky130_fd_sc_hd__o21bai_2
+       12   135.13   sky130_fd_sc_hd__o221a_2
+       52        -   sky130_fd_sc_hd__o221ai_1
+        1   15.014   sky130_fd_sc_hd__o221ai_2
+       13        -   sky130_fd_sc_hd__o22a_1
+      239        -   sky130_fd_sc_hd__o22ai_1
+        1   12.512   sky130_fd_sc_hd__o22ai_2
+        8        -   sky130_fd_sc_hd__o2bb2ai_1
+        3        -   sky130_fd_sc_hd__o311a_1
+       15        -   sky130_fd_sc_hd__o311ai_0
+        4        -   sky130_fd_sc_hd__o311ai_1
+        2   32.531   sky130_fd_sc_hd__o311ai_2
+       15        -   sky130_fd_sc_hd__o31a_1
+       60        -   sky130_fd_sc_hd__o31ai_1
+        2   25.024   sky130_fd_sc_hd__o31ai_2
+        1    21.27   sky130_fd_sc_hd__o31ai_4
+        3        -   sky130_fd_sc_hd__o32a_1
+       22        -   sky130_fd_sc_hd__o32ai_1
+        1        -   sky130_fd_sc_hd__o41a_1
+        8        -   sky130_fd_sc_hd__o41ai_1
+        2   55.053   sky130_fd_sc_hd__o41ai_4
+        2        -   sky130_fd_sc_hd__or2_0
+        8        -   sky130_fd_sc_hd__or2_1
+       39  243.984   sky130_fd_sc_hd__or2_2
+       52        -   sky130_fd_sc_hd__or3_1
+        3        -   sky130_fd_sc_hd__or3b_1
+        6    52.55   sky130_fd_sc_hd__or3b_2
+       18        -   sky130_fd_sc_hd__or4_1
+        1        -   sky130_fd_sc_hd__or4b_1
+      464        -   sky130_fd_sc_hd__xnor2_1
+       17  276.515   sky130_fd_sc_hd__xnor2_2
+       62        -   sky130_fd_sc_hd__xnor3_1
+        1        -   sky130_fd_sc_hd__xnor3_2
+      220        -   sky130_fd_sc_hd__xor2_1
+        1   16.266   sky130_fd_sc_hd__xor2_2
+       27        -   sky130_fd_sc_hd__xor3_1
+
+   Area for cell type \sky130_fd_sc_hd__a2111o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a2111oi_0 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a2111oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a211o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a211oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a21boi_0 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a21boi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a21o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a21oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a221o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a221oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a222oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a22o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a22oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a2bb2oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a311o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a311oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a31o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a31oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a32o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a32oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a41o_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__a41oi_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and2_0 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and2_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and2b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and3_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and3b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and4_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__and4b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__clkbuf_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__clkbuf_2 is unknown!
+   Area for cell type \sky130_fd_sc_hd__clkinv_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__dfrtp_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__edfxtp_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__inv_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__maj3_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__maj3_2 is unknown!
+   Area for cell type \sky130_fd_sc_hd__mux2i_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__mux2i_2 is unknown!
+   Area for cell type \sky130_fd_sc_hd__mux2i_4 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand2_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand2b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand3_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand3b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand4_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand4b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nand4bb_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor2_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor2b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor3_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor3b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor4_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor4b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__nor4bb_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o2111a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o2111ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o211a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o211ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o21a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o21ai_0 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o21ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o21bai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o221ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o22a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o22ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o2bb2ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o311a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o311ai_0 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o311ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o31a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o31ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o32a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o32ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o41a_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__o41ai_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__or2_0 is unknown!
+   Area for cell type \sky130_fd_sc_hd__or2_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__or3_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__or3b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__or4_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__or4b_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__xnor2_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__xnor3_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__xnor3_2 is unknown!
+   Area for cell type \sky130_fd_sc_hd__xor2_1 is unknown!
+   Area for cell type \sky130_fd_sc_hd__xor3_1 is unknown!
+
+   Chip area for module '\ibex_core': 18539.030400
+     of which used for sequential elements: 236.476800 (1.28%)
+
+24. Executing Verilog backend.
+
+24.1. Executing BMUXMAP pass.
+
+24.2. Executing DEMUXMAP pass.
+Dumping module `\ibex_core'.
+
+25. Executing JSON backend.

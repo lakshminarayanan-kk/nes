@@ -1,0 +1,15 @@
+
+===========================================================================
+Clock Skew (Setup)
+============================================================================
+Writing metric clock__skew__worst_setup__corner:nom_tt_025C_1v80: 17.309853595995826
+======================= nom_tt_025C_1v80 Corner ===================================
+
+Clock core_clk
+17.600424 source latency if_stage_i.instr_fetch_err_o$_DFFE_PP_/CLK ^
+-0.490571 target latency gen_regfile_ff.register_file_i.rf_reg[207]$_DFFE_PN0P_/CLK ^
+0.200000 clock uncertainty
+0.000000 CRPR
+--------------
+17.309855 setup skew
+

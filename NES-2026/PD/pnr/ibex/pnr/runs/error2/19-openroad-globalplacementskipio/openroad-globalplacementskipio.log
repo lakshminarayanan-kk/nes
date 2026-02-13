@@ -1,0 +1,98 @@
+Reading OpenROAD database at '/foss/designs/ibex/pnr/runs/error2/16-openroad-generatepdn/ibex_core.odb'…
+Reading library file at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading design constraints file at 'synth.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ global_placement -density 0.418178 -skip_io -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 677.580 682.720 ) um
+[INFO GPL-0006] NumInstances:             22125
+[INFO GPL-0007] NumPlaceInstances:        15157
+[INFO GPL-0008] NumFixedInstances:         6968
+[INFO GPL-0009] NumDummyInstances:            0
+[INFO GPL-0010] NumNets:                  15315
+[INFO GPL-0011] NumPins:                  56767
+[INFO GPL-0012] DieBBox:  (  0.000  0.000 ) ( 683.255 693.975 ) um
+[INFO GPL-0013] CoreBBox: (  5.520 10.880 ) ( 677.580 682.720 ) um
+[INFO GPL-0016] CoreArea:            451516.790 um^2
+[INFO GPL-0017] NonPlaceInstsArea:     9954.547 um^2
+[INFO GPL-0018] PlaceInstsArea:      135562.515 um^2
+[INFO GPL-0019] Util:                    30.701 %
+[INFO GPL-0020] StdInstsArea:        135562.515 um^2
+[INFO GPL-0021] MacroInstsArea:           0.000 um^2
+[INFO GPL-0031] FillerInit:NumGCells:     21117
+[INFO GPL-0032] FillerInit:NumGNets:      15315
+[INFO GPL-0033] FillerInit:NumGPins:      56767
+[INFO GPL-0023] TargetDensity:            0.418
+[INFO GPL-0024] AvrgPlaceInstArea:        8.944 um^2
+[INFO GPL-0025] IdealBinArea:            21.388 um^2
+[INFO GPL-0026] IdealBinCnt:              21110
+[INFO GPL-0027] TotalBinArea:        451516.790 um^2
+[INFO GPL-0028] BinCnt:       128    128
+[INFO GPL-0029] BinSize: (  5.251  5.249 )
+[INFO GPL-0030] NumBins: 16384
+[NesterovSolve] Iter:    1 overflow: 0.999 HPWL: 39615614
+[NesterovSolve] Iter:   10 overflow: 0.999 HPWL: 27487727
+[NesterovSolve] Iter:   20 overflow: 0.999 HPWL: 27161994
+[NesterovSolve] Iter:   30 overflow: 0.999 HPWL: 27051561
+[NesterovSolve] Iter:   40 overflow: 0.999 HPWL: 26975717
+[NesterovSolve] Iter:   50 overflow: 0.999 HPWL: 26934922
+[NesterovSolve] Iter:   60 overflow: 0.999 HPWL: 26921285
+[NesterovSolve] Iter:   70 overflow: 0.999 HPWL: 26933415
+[NesterovSolve] Iter:   80 overflow: 0.999 HPWL: 26973911
+[NesterovSolve] Iter:   90 overflow: 0.999 HPWL: 27066642
+[NesterovSolve] Iter:  100 overflow: 0.999 HPWL: 27290096
+[NesterovSolve] Iter:  110 overflow: 0.998 HPWL: 27879242
+[NesterovSolve] Iter:  120 overflow: 0.998 HPWL: 29378238
+[NesterovSolve] Iter:  130 overflow: 0.997 HPWL: 33080018
+[NesterovSolve] Iter:  140 overflow: 0.995 HPWL: 39754013
+[NesterovSolve] Iter:  150 overflow: 0.993 HPWL: 48986763
+[NesterovSolve] Iter:  160 overflow: 0.989 HPWL: 60309329
+[NesterovSolve] Iter:  170 overflow: 0.984 HPWL: 73953138
+[NesterovSolve] Iter:  180 overflow: 0.978 HPWL: 89688059
+[NesterovSolve] Iter:  190 overflow: 0.970 HPWL: 108319107
+[NesterovSolve] Iter:  200 overflow: 0.958 HPWL: 131215408
+[NesterovSolve] Iter:  210 overflow: 0.943 HPWL: 158552802
+[NesterovSolve] Iter:  220 overflow: 0.923 HPWL: 189244937
+[NesterovSolve] Iter:  230 overflow: 0.899 HPWL: 222396682
+[NesterovSolve] Iter:  240 overflow: 0.873 HPWL: 257723729
+[NesterovSolve] Iter:  250 overflow: 0.843 HPWL: 294747683
+[NesterovSolve] Iter:  260 overflow: 0.809 HPWL: 330674260
+[NesterovSolve] Iter:  270 overflow: 0.773 HPWL: 365846271
+[NesterovSolve] Iter:  280 overflow: 0.734 HPWL: 400300310
+[NesterovSolve] Iter:  290 overflow: 0.693 HPWL: 432698804
+[NesterovSolve] Iter:  300 overflow: 0.648 HPWL: 462095021
+[NesterovSolve] Iter:  310 overflow: 0.599 HPWL: 490303096
+[NesterovSolve] Iter:  320 overflow: 0.549 HPWL: 519018974
+[NesterovSolve] Iter:  330 overflow: 0.497 HPWL: 540240278
+[NesterovSolve] Iter:  340 overflow: 0.451 HPWL: 554015391
+[NesterovSolve] Iter:  350 overflow: 0.405 HPWL: 564884498
+[NesterovSolve] Iter:  360 overflow: 0.362 HPWL: 575299887
+[NesterovSolve] Iter:  370 overflow: 0.323 HPWL: 580309148
+[NesterovSolve] Iter:  380 overflow: 0.291 HPWL: 583862841
+[NesterovSolve] Iter:  390 overflow: 0.258 HPWL: 587217060
+[NesterovSolve] Iter:  400 overflow: 0.229 HPWL: 590032842
+[NesterovSolve] Iter:  410 overflow: 0.200 HPWL: 592306800
+[NesterovSolve] Iter:  420 overflow: 0.174 HPWL: 594215479
+[NesterovSolve] Iter:  430 overflow: 0.151 HPWL: 595738765
+[NesterovSolve] Iter:  440 overflow: 0.133 HPWL: 597196579
+[NesterovSolve] Iter:  450 overflow: 0.115 HPWL: 598512123
+[NesterovSolve] Iter:  460 overflow: 0.100 HPWL: 599746665
+[NesterovSolve] Finished with Overflow: 0.099545
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               494    1854.28
+  Tap cell                               6474    8100.27
+  Buffer                                 1269    5771.79
+  Inverter                                208     780.75
+  Sequential cell                        1938   49864.07
+  Multi-Input combinational cell        11742   79145.91
+  Total                                 22125  145517.06
+Writing OpenROAD database to '/foss/designs/ibex/pnr/runs/error2/19-openroad-globalplacementskipio/ibex_core.odb'…
+Writing netlist to '/foss/designs/ibex/pnr/runs/error2/19-openroad-globalplacementskipio/ibex_core.nl.v'…
+Writing powered netlist to '/foss/designs/ibex/pnr/runs/error2/19-openroad-globalplacementskipio/ibex_core.pnl.v'…
+Writing layout to '/foss/designs/ibex/pnr/runs/error2/19-openroad-globalplacementskipio/ibex_core.def'…
+Writing timing constraints to '/foss/designs/ibex/pnr/runs/error2/19-openroad-globalplacementskipio/ibex_core.sdc'…
